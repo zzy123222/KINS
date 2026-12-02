@@ -1,0 +1,8 @@
+experiment: protocol_v12_gsm8k_phrasing
+data: "pooled Confirm-D + Confirm-E GSM8K (same recipients as plan v11; select_recipients, max 150)"
+script: "scripts/92_answer_insertion.py --templates"
+protocol: {k: 8, free_steps: 512, answer_steps: 256, conditions: [N, A, A2, A3]}
+endpoints: {primary: close_within_512, secondary: [close_within_256]}
+hypotheses: {H1: "A2 - N > 0", H2: "A2 - A3 > 0", H3: "A - A3 > 0"}
+test: "one-sided paired sign-flip, BH over H1-H3 per model (scripts/95_confirm_v10.py)"
+amendments: []

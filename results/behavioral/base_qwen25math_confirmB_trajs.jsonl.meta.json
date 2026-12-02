@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-10-20T11:47:08",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": "f08336b2c87e7d842956b4886cb3a6b1244c0798",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "experiment": "base_qwen25math_1p5b_confirmB",
+  "model_id": "Qwen/Qwen2.5-Math-1.5B",
+  "n_problems": 150,
+  "seeds": [
+    11,
+    23
+  ]
+}

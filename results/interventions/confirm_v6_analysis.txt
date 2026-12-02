@@ -1,0 +1,20 @@
+== results/interventions/confirm_v6_mask_15.jsonl: trajectories 150
+  close_within_256 (PRIMARY): n=150 N0=0.172 MA=0.116 MC=0.180
+    H1 N0-MA +0.057 [+0.022,+0.094] p=0.0006 q=0.0006 PASS
+    H2 MC-MA +0.064 [+0.027,+0.102] p=0.0005 q=0.0006 PASS
+  close_within_128: n=150 N0=0.074 MA=0.065 MC=0.083
+    H1 N0-MA +0.009 [-0.019,+0.037] p=0.2845 q=0.2845 fail
+    H2 MC-MA +0.018 [-0.010,+0.048] p=0.1177 q=0.2354 fail
+  close_within_64: n=150 N0=0.042 MA=0.020 MC=0.040
+    H1 N0-MA +0.022 [-0.004,+0.049] p=0.0680 q=0.0808 fail
+    H2 MC-MA +0.020 [-0.005,+0.047] p=0.0808 q=0.0808 fail
+== results/interventions/confirm_v6_mask_7.jsonl: trajectories 150
+  close_within_256 (PRIMARY): n=150 N0=0.193 MA=0.141 MC=0.183
+    H1 N0-MA +0.052 [+0.019,+0.085] p=0.0008 q=0.0017 PASS
+    H2 MC-MA +0.043 [+0.013,+0.073] p=0.0044 q=0.0044 PASS
+  close_within_128: n=150 N0=0.071 MA=0.052 MC=0.070
+    H1 N0-MA +0.018 [-0.007,+0.043] p=0.0892 q=0.1127 fail
+    H2 MC-MA +0.018 [-0.008,+0.045] p=0.1127 q=0.1127 fail
+  close_within_64: n=150 N0=0.033 MA=0.016 MC=0.035
+    H1 N0-MA +0.018 [-0.003,+0.042] p=0.0776 q=0.0776 fail
+    H2 MC-MA +0.019 [-0.003,+0.044] p=0.0666 q=0.0776 fail

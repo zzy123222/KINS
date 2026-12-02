@@ -1,0 +1,12 @@
+experiment: protocol_v9_answer_insertion
+data: "Confirm-C trajectories and native atlas (results/behavioral/confirm_c_{1p5b,7b}_trajs.jsonl; confirm_c_{15,7}_native.jsonl);
+       recipients by select_recipients (stable t_s, t_s >= 64, OGap >= 384, one per problem), max 100"
+script: scripts/92_answer_insertion.py
+protocol: {k: 8, free_steps: 512, answer_steps: 256, conditions: [N, A, W, U]}
+endpoints: {primary: close_within_512, secondary: [close_within_256, tokens_to_close (censored at 512), accuracy among closed]}
+hypotheses:
+  H1: "A - N > 0"
+  H2: "A - U > 0"
+  H3: "A - W > 0 (integer answers)"
+test: "one-sided paired sign-flip, 20000 draws, (b+1)/(B+1); BH over H1-H3"
+amendments: []

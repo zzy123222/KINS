@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-10-06T09:14:58",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": null,
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "experiment": "sentinel_7b_expanded",
+  "model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "cue": "native",
+  "cue_text": "\n</think>\n",
+  "prior": "uniform",
+  "rollout_mode": "cached",
+  "n_forced_rollouts": 13798,
+  "out": "results/prefix_sufficiency/sentinel7b_native.jsonl"
+}

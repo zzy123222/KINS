@@ -1,0 +1,10 @@
+== results/interventions/confirm_v21_deer_g_q4.jsonl: n=300, DEER exited 0.98, mean checks 1.9
+   accuracy natural 0.890  DEER 0.743  self-commit 0.907
+   tokens natural 1553  DEER 432  self-commit 1300
+   H5 commit - DEER (non-inferiority -0.05): +0.163 [+0.118,+0.210] p=0.0001 PASS; superiority p=0.0001
+   tokens DEER - commit: -869 [-954,-789]
+== results/interventions/confirm_v21_deer_m_q4.jsonl: n=150, DEER exited 0.88, mean checks 3.8
+   accuracy natural 0.593  DEER 0.600  self-commit 0.683
+   tokens natural 2742  DEER 963  self-commit 2292
+   H5 commit - DEER (non-inferiority -0.05): +0.083 [-0.007,+0.170] p=0.0030 PASS; superiority p=0.0356
+   tokens DEER - commit: -1330 [-1515,-1143]

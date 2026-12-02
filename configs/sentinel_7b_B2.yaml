@@ -1,0 +1,65 @@
+experiment: sentinel_7b_confirmB_seeds3741
+model:
+  model_id: deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+  dtype: bfloat16
+  device_map: auto
+  trust_remote_code: true
+  force_think_prefix: false
+  think_prefix: '<think>
+
+    '
+generation:
+  temperature: 0.6
+  top_p: 0.95
+  top_k: 0
+  min_p: 0.0
+  max_new_tokens: 4096
+  do_sample: true
+  seeds:
+  - 37
+  - 41
+prefix:
+  coarse_step: 128
+  coarse_k: 2
+  refine_step: 32
+  refine_k: 8
+  suff_threshold: 0.8
+  stability_points: 2
+  close_think_cue: '
+
+    </think>
+
+    Based on the reasoning above, stop thinking now and provide only the final answer.
+    Put the final answer in \boxed{...}.'
+  drop_threshold: 0.5
+  max_refine_events: 4
+  beta_prior: uniform
+  cue: native
+  rollout_mode: cached
+probe:
+  val_fraction: 0.2
+  test_fraction: 0.2
+  c_grid:
+  - 0.01
+  - 0.1
+  - 1.0
+  - 10.0
+  random_state: 17
+  stop_horizons:
+  - 32
+  - 64
+  - 128
+intervention:
+  alpha_grid:
+  - -2.0
+  - -1.0
+  - -0.5
+  - 0.0
+  - 0.5
+  - 1.0
+  - 2.0
+  window_start: -32
+  window_end: 32
+  random_controls: 20
+cache_dir: /home/zzy/Public_Analysis/CS_mech_2/hf_cache
+output_dir: results

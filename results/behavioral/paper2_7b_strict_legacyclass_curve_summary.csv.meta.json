@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-10-17T03:11:05",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": "bc4c14974796c813dc62f5c27c467b441263a149",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "strict_completed_only": true,
+  "no_boundary_extrapolation": true,
+  "cluster_unit": "problem_id",
+  "bootstrap_reps": 2000,
+  "difficulty": "leave-one-seed-out problem accuracy",
+  "deltas": [
+    -64,
+    64,
+    128,
+    256,
+    512,
+    1024
+  ]
+}

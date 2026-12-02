@@ -1,0 +1,18 @@
+== results/interventions/confirm_v13_insert_q4.jsonl: recipients 90
+  close_within_512 (PRIMARY): N=0.024 A=0.114 W=0.007 U=0.014
+    H1 A-N +0.090 [+0.051,+0.135] n=90 p=0.0000 q=0.0001 PASS
+    H2 A-U +0.100 [+0.060,+0.144] n=90 p=0.0000 q=0.0001 PASS
+    H3 A-W +0.103 [+0.055,+0.156] n=68 p=0.0001 q=0.0001 PASS
+  close_within_256: N=0.000 A=0.014 W=0.000 U=0.000
+    H1 A-N +0.014 [+0.003,+0.032] n=90 p=0.0312 q=0.0469 PASS
+    H2 A-U +0.014 [+0.003,+0.032] n=90 p=0.0312 q=0.0469 PASS
+    H3 A-W +0.015 [+0.002,+0.037] n=68 p=0.0627 q=0.0627 fail
+  tokens_to_close: N=510.294 A=497.118 W=511.636 U=510.978
+    H1 A-N -13.176 [-21.729,-6.458] n=90 p=0.0000 q=0.0000 PASS
+    H2 A-U -13.860 [-22.534,-7.022] n=90 p=0.0000 q=0.0000 PASS
+    H3 A-W -14.575 [-24.869,-6.294] n=68 p=0.0000 q=0.0000 PASS
+  N: closed continuations 17, accuracy among closed 0.059
+  A: closed continuations 82, accuracy among closed 0.524
+  W: closed continuations 4, accuracy among closed 0.250
+  U: closed continuations 10, accuracy among closed 0.100
+  W: copied inserted wrong value 0 of 4 closed

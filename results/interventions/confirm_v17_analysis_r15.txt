@@ -1,0 +1,8 @@
+== results/interventions/confirm_v17_commit_r15.jsonl: n=120, triggered 0.59, truncated 0.28
+   tokens  natural 2278  commit 1850  (saving 18.8%; rollout overhead 3617/traj)
+   accuracy natural 0.683  commit 0.738  early-exit 0.758
+   truncated (34): commit accuracy 0.206, commit tokens 3267 (natural 0.000, 4096-cap)
+   H1 tokens natural-commit         n=120 +428.337 [+302.524,+563.322] p=0.0001 q=0.0001 PASS
+   H2 acc commit-natural > -0.05    n=120 +0.054 [+0.017,+0.096] p=0.0001 q=0.0001 PASS
+   H3 acc commit-exit (triggered)   n= 71 -0.035 [-0.070,-0.007] p=1.0000 q=1.0000 fail
+   net saving incl. rollout overhead: -3189 tokens/traj (-140.0%)

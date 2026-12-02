@@ -1,0 +1,12 @@
+experiment: protocol_v16_qwen3_counterfactual
+models: [Qwen/Qwen3-4B (primary), Qwen/Qwen3-8B (secondary; underpowered if n < 30)]
+script: "scripts/80_counterfactual_answer_donor.py --layers 6-7 --gap 32 --k 8 --answer-steps 256 --conditions M0,M1,MW,C1"
+data: "integer-answer pairs from Confirm-C and Confirm-F (build_pairs, width 32, OGap >= 384)"
+endpoints: {primary: close_within_256, secondary: [close_within_128]}
+hypotheses:
+  H1: "M1 - MW > 0"
+  H2: "M0 - MW > 0"
+  H3: "M1 - M0 > 0"
+test: "one-sided paired sign-flip, BH over H1-H3 per model (scripts/83_confirm_v5.py, unchanged); n < 30 underpowered"
+descriptive: "copying of the counterfactual value among closed MW continuations"
+amendments: []

@@ -1,0 +1,9 @@
+== results/interventions/confirm_v24_maskall_gpqa_q4.jsonl: trajectories 61
+  close_within_256 (PRIMARY): n=61 N0=0.428 MA=0.336 MC=0.428 MAall=0.256 MCall=0.432
+    H1 N0-MAall     +0.172 [+0.113,+0.236] p=0.0001 q=0.0001 PASS
+    H2 MCall-MAall  +0.176 [+0.113,+0.240] p=0.0001 q=0.0001 PASS
+    H3 MA-MAall     +0.080 [+0.029,+0.137] p=0.0021 q=0.0021 PASS
+  close_within_128: n=61 N0=0.189 MA=0.156 MC=0.193 MAall=0.119 MCall=0.162
+    H1 N0-MAall     +0.070 [+0.006,+0.131] p=0.0239 q=0.0358 PASS
+    H2 MCall-MAall  +0.043 [-0.004,+0.090] p=0.0527 q=0.0527 fail
+    H3 MA-MAall     +0.037 [+0.008,+0.070] p=0.0153 q=0.0358 PASS

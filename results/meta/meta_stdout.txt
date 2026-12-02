@@ -1,0 +1,9 @@
+40 tests; 39 significant after global BH; all effects positive: True
+                                      claim  k  models  datasets  pooled    lo    hi     z    I2  all_positive  n_sig_global
+            Persistent write pushes closing  6       4         2   0.397 0.255 0.539 5.495 0.925          True             6
+                   Same-problem specificity  6       4         2   0.267 0.143 0.391 4.232 0.911          True             6
+        Read-out through window keys/values  4       4         1   0.518 0.353 0.682 6.161 0.899          True             4
+Stated answer must agree (true vs answer+7)  6       4         2   0.438 0.279 0.598 5.392 0.928          True             6
+    Necessity: hiding own answer statements  8       4         2   0.086 0.044 0.128 4.026 0.909          True             7
+  Sufficiency: inserting a committed answer  6       4         2   0.232 0.107 0.357 3.650 0.969          True             6
+  Commitment: committed vs hedged statement  4       2         2   0.151 0.060 0.242 3.250 0.942          True             4

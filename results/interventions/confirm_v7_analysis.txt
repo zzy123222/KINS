@@ -1,0 +1,24 @@
+== results/interventions/confirm_v7_route_15.jsonl close_within_256 (PRIMARY): n=80 KVgap=0.131 KVwin=0.539 KVwinHi=0.145 KVwinK=0.145 KVwinLo=0.566 KVwinV=0.191 M0=0.153 M1=0.520
+    H1 KVwin-M0 >0                 +0.386 [+0.314,+0.461] p=0.0000 q=0.0001 PASS
+    H2 KVgap-M0 equiv              -0.022 [-0.055,+0.009] p=0.0002 q=0.0002 PASS
+    H3 KVwinLo-M0 >0               +0.412 [+0.339,+0.489] p=0.0000 q=0.0001 PASS
+    H4 KVwinHi-M0 equiv            -0.008 [-0.041,+0.023] p=0.0000 q=0.0001 PASS
+    H5 KVwin > K-only and V-only   +0.312 [+0.248,+0.383] p=0.0000 q=0.0001 PASS
+== results/interventions/confirm_v7_route_15.jsonl close_within_128: n=80 KVgap=0.050 KVwin=0.314 KVwinHi=0.037 KVwinK=0.061 KVwinLo=0.334 KVwinV=0.086 M0=0.052 M1=0.303
+    H1 KVwin-M0 >0                 +0.263 [+0.195,+0.334] p=0.0000 q=0.0000 PASS
+    H2 KVgap-M0 equiv              -0.002 [-0.016,+0.014] p=0.0000 q=0.0000 PASS
+    H3 KVwinLo-M0 >0               +0.283 [+0.212,+0.359] p=0.0000 q=0.0000 PASS
+    H4 KVwinHi-M0 equiv            -0.014 [-0.031,+0.003] p=0.0000 q=0.0000 PASS
+    H5 KVwin > K-only and V-only   +0.209 [+0.144,+0.278] p=0.0000 q=0.0000 PASS
+== results/interventions/confirm_v7_route_7.jsonl close_within_256 (PRIMARY): n=52 KVgap=0.197 KVwin=0.570 KVwinHi=0.175 KVwinK=0.204 KVwinLo=0.608 KVwinV=0.207 M0=0.183 M1=0.543
+    H1 KVwin-M0 >0                 +0.387 [+0.305,+0.471] p=0.0000 q=0.0001 PASS
+    H2 KVgap-M0 equiv              +0.014 [-0.026,+0.060] p=0.0030 q=0.0030 PASS
+    H3 KVwinLo-M0 >0               +0.425 [+0.332,+0.519] p=0.0000 q=0.0001 PASS
+    H4 KVwinHi-M0 equiv            -0.007 [-0.050,+0.034] p=0.0008 q=0.0011 PASS
+    H5 KVwin > K-only and V-only   +0.293 [+0.216,+0.375] p=0.0000 q=0.0001 PASS
+== results/interventions/confirm_v7_route_7.jsonl close_within_128: n=52 KVgap=0.060 KVwin=0.308 KVwinHi=0.050 KVwinK=0.082 KVwinLo=0.365 KVwinV=0.079 M0=0.053 M1=0.279
+    H1 KVwin-M0 >0                 +0.255 [+0.180,+0.337] p=0.0000 q=0.0000 PASS
+    H2 KVgap-M0 equiv              +0.007 [-0.014,+0.029] p=0.0000 q=0.0000 PASS
+    H3 KVwinLo-M0 >0               +0.312 [+0.219,+0.418] p=0.0000 q=0.0000 PASS
+    H4 KVwinHi-M0 equiv            -0.002 [-0.017,+0.012] p=0.0000 q=0.0000 PASS
+    H5 KVwin > K-only and V-only   +0.197 [+0.123,+0.279] p=0.0000 q=0.0000 PASS

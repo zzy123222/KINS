@@ -1,0 +1,8 @@
+== results/interventions/confirm_v18_self_q4.jsonl: n=150, triggered 0.80, truncated 0.39
+   tokens natural 2742 commit 2292 (saving 16.4%; no overhead)
+   accuracy natural 0.593 commit 0.683 exit 0.680
+   truncated (59): commit accuracy 0.322, tokens 3541
+   triggered (120): commit acc 0.821 vs exit 0.817 vs natural 0.708
+   H1 tokens natural-commit       n=150 +449.200 [+354.923,+550.393] p=0.0001 q=0.0001 PASS
+   H2 acc commit-natural > -0.05  n=150 +0.090 [+0.033,+0.150] p=0.0001 q=0.0001 PASS
+   H3 acc commit-natural > 0      n=150 +0.090 [+0.033,+0.150] p=0.0018 q=0.0018 PASS

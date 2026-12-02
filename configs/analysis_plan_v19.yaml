@@ -1,0 +1,9 @@
+experiment: protocol_v19_budget_forcing
+models: [Qwen/Qwen3-4B, Qwen/Qwen3-8B]
+baseline: "close at budget B = mean v18 reasoning tokens of that model with the native cue; answer from 2 rollouts; trajectories that
+           close naturally before B keep their natural outcome (scripts/111_budget_forcing.py)"
+hypotheses:
+  H1: "accuracy: mean(v18_correct - budget_correct) > 0   (commit beats budget forcing at the same mean budget)"
+  H2: "accuracy: mean(budget_correct - natural_correct) > 0 (descriptive check that the budget itself is not the cause; reported, not required)"
+test: "paired over trajectories; one-sided sign-flip; bootstrap 95% CI; BH over H1-H2 per model (scripts/112_confirm_v19.py)"
+amendments: []

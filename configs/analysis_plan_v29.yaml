@@ -1,0 +1,10 @@
+model: "DeepSeek-R1-Distill-Llama-8B (32 layers)"
+data: "Confirm-F (231 MATH-500 problems never run on this model), seeds 101-106, 4096-token cap"
+design: "as plan v15: same-problem pre-close donor window written into the recipient's mid-gap window, 32-token natural gap, K=8"
+A: {script: "57_rescue_matrix_v3.py --answer-basis none --layers 6-7 --conditions M0,M1,C1,C4"}
+B: {script: "57_rescue_matrix_v3.py --answer-basis none --layers 20-31 --conditions M0,M1"}
+C: {script: "75_persistence_mechanism.py --layers 6-7 --mid 16 --conditions M0,M1,KVwin,KVgap,KVwinLo,KVwinHi,KVwinK,KVwinV"}
+hypotheses: "H1-H9 of plan v15 unchanged (late block = layers 20-31; K/V split at layer 16); endpoint close_within_256; equivalence +-0.08"
+analysis: "100_confirm_v15.py l8 v29"
+power: "fewer than 30 eligible recipients -> reported as underpowered"
+amendments: []

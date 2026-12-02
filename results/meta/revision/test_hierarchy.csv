@@ -1,0 +1,7 @@
+layer,count,correction,role
+Pre-registered superiority tests of the seven central claims,49,one BH over all 40 (plus BH within plan and model),primary confirmation
+"Pre-registered test rows in all frozen plans (v4-v16), incl. equivalence and secondary",108,BH within plan and model,complete record (Appendix C)
+"Pre-registered equivalence hypotheses (TOST, margin 0.08)",20,TOST within plan; margins 0.05/0.10 as sensitivity,absence of effect where predicted
+Decoding-policy and baseline tests (v17-v21),32,BH within plan and model,application
+Post-training comparison (v20),15,BH over H1-H5 per endpoint,post-training
+Exploratory donor-window contrasts,460,one global BH,exploratory

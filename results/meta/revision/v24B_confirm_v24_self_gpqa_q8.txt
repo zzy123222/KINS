@@ -1,0 +1,8 @@
+== results/interventions/confirm_v24_self_gpqa_q8.jsonl: n=198, triggered 0.64, truncated 0.56
+   tokens natural 6348 commit 5596 (saving 11.8%; no overhead)
+   accuracy natural 0.354 commit 0.391 exit 0.389
+   truncated (110): commit accuracy 0.159, tokens 7464
+   triggered (126): commit acc 0.591 vs exit 0.587 vs natural 0.532
+   H1 tokens natural-commit       n=198 +751.576 [+569.088,+950.028] p=0.0001 q=0.0003 PASS
+   H2 acc commit-natural > -0.05  n=198 +0.038 [-0.015,+0.091] p=0.0006 q=0.0009 PASS
+   H3 acc commit-natural > 0      n=198 +0.038 [-0.013,+0.091] p=0.0887 q=0.0887 fail

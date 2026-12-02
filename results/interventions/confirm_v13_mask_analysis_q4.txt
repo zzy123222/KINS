@@ -1,0 +1,10 @@
+== results/interventions/confirm_v13_mask_q4.jsonl: trajectories 144
+  close_within_256 (PRIMARY): n=144 N0=0.126 MA=0.095 MC=0.133
+    H1 N0-MA +0.030 [+0.008,+0.056] p=0.0084 q=0.0084 PASS
+    H2 MC-MA +0.037 [+0.014,+0.064] p=0.0019 q=0.0038 PASS
+  close_within_128: n=144 N0=0.072 MA=0.047 MC=0.071
+    H1 N0-MA +0.025 [+0.001,+0.054] p=0.0406 q=0.0406 PASS
+    H2 MC-MA +0.024 [+0.002,+0.052] p=0.0376 q=0.0406 PASS
+  close_within_64: n=144 N0=0.034 MA=0.026 MC=0.030
+    H1 N0-MA +0.008 [-0.010,+0.028] p=0.2506 q=0.3737 fail
+    H2 MC-MA +0.004 [-0.015,+0.023] p=0.3737 q=0.3737 fail

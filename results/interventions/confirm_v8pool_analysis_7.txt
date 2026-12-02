@@ -1,0 +1,20 @@
+== 7_pooled close_within_256 part A: n=101 N0=0.269 MA=0.162 MC=0.259
+== 7_pooled close_within_256 part B: n=39 M0=0.279 M1=0.532 MW=0.292 C1=0.378
+     M0: closed 87, copy of counterfactual 0.000
+     M1: closed 166, copy of counterfactual 0.000
+     MW: closed 91, copy of counterfactual 0.000
+     C1: closed 118, copy of counterfactual 0.000
+    A1 N0-MA  +0.106 [+0.067,+0.147] p=0.0000 q=0.0001 PASS
+    A2 MC-MA  +0.097 [+0.061,+0.132] p=0.0000 q=0.0001 PASS
+    B1 M1-M0  +0.253 [+0.170,+0.337] p=0.0000 q=0.0001 PASS
+    B2 M1-C1  +0.154 [+0.067,+0.247] p=0.0007 q=0.0009 PASS
+    B3 M1-MW  +0.240 [+0.144,+0.337] p=0.0001 q=0.0001 PASS
+    B4 M0-MW  -0.013 [-0.106,+0.083] p=0.6268 q=0.6268 fail
+== 7_pooled close_within_128 part A: n=101 N0=0.088 MA=0.059 MC=0.075
+== 7_pooled close_within_128 part B: n=39 M0=0.067 M1=0.263 MW=0.112 C1=0.192
+    A1 N0-MA  +0.028 [+0.004,+0.056] p=0.0229 q=0.0386 PASS
+    A2 MC-MA  +0.016 [-0.010,+0.045] p=0.1526 q=0.1832 fail
+    B1 M1-M0  +0.196 [+0.131,+0.260] p=0.0000 q=0.0001 PASS
+    B2 M1-C1  +0.071 [+0.010,+0.138] p=0.0257 q=0.0386 PASS
+    B3 M1-MW  +0.151 [+0.093,+0.212] p=0.0000 q=0.0001 PASS
+    B4 M0-MW  -0.045 [-0.106,+0.010] p=0.9448 q=0.9448 fail

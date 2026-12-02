@@ -1,0 +1,15 @@
+experiment: protocol_v5_counterfactual_answer
+data:
+  recipients: "plan v4 recipients (results/interventions/pairs_v4_{15,7}.jsonl selection rule; Confirm-C), restricted to
+               problems whose donor answer is an integer and appears in the last 600 characters of the donor's reasoning"
+script: scripts/80_counterfactual_answer_donor.py
+protocol: {layers: "13-14", width: 32, gap: 32, k: 8, free_steps: 256, answer_steps: 256, delta: 7, conditions: [M0, M1, MW, C1]}
+endpoints:
+  primary: close_within_256
+  secondary: [close_within_128, "copy of the counterfactual answer among closed continuations (answer_steps 256)", "accuracy among closed"]
+hypotheses:
+  H1: {contrast: "M1 - MW", test: "one-sided > 0"}
+  H2: {contrast: "M0 - MW", test: "one-sided > 0 (counterfactual answer suppresses closing below no write)"}
+  H3: {contrast: "M1 - M0", test: "one-sided > 0 (re-tokenised true donor replicates the persistence effect)"}
+test: "paired sign-flip, 20000 draws, (b+1)/(B+1); BH over H1-H3"
+amendments: []

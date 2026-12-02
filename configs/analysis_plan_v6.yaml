@@ -1,0 +1,13 @@
+experiment: protocol_v6_answer_mask_necessity
+data:
+  trajectories: {r1_1p5b: results/behavioral/confirm_c_1p5b_trajs.jsonl, r1_7b: results/behavioral/confirm_c_7b_trajs.jsonl}
+  selection: "correct, completed; first explicit answer marker ('\\boxed{', 'final answer', 'Final Answer', 'Therefore,') at
+              m >= 300 and t_stop - m >= 64 and m - 208 >= 50; first qualifying trajectory per problem in file order; max 150"
+script: scripts/84_answer_mask_necessity.py
+protocol: {before: 8, after: 24, shift: 200, k: 8, free_steps: 256, conditions: [N0, MA, MC]}
+endpoints: {primary: close_within_256, secondary: [close_within_128, close_within_64]}
+hypotheses:
+  H1: {contrast: "N0 - MA", test: "one-sided > 0"}
+  H2: {contrast: "MC - MA", test: "one-sided > 0"}
+test: "paired sign-flip over trajectories, 20000 draws, (b+1)/(B+1); BH over H1-H2"
+amendments: []

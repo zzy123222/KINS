@@ -1,0 +1,27 @@
+torch>=2.5
+transformers>=4.51,<6
+tokenizers>=0.20
+accelerate>=1.2
+datasets>=3.2
+sentencepiece>=0.2
+numpy>=1.26
+pandas>=2.2
+pyarrow>=17
+scipy>=1.13
+scikit-learn>=1.5
+statsmodels>=0.14
+sympy>=1.13
+matplotlib>=3.9
+pyyaml>=6.0
+tqdm>=4.66
+rich>=13.9
+zarr>=2.18
+h5py>=3.11
+ruptures>=1.1.9
+hmmlearn>=0.3.3
+pytest>=8.3
+# Optional but recommended for math evaluation / training:
+# math-verify
+# peft>=0.14
+# trl>=0.15
+# bitsandbytes>=0.45

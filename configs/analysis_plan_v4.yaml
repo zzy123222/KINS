@@ -1,0 +1,52 @@
+experiment: protocol_v4_confirmatory
+data:
+  problems: data/processed/confirm_c_problems.jsonl
+  models:
+    r1_1p5b: {config: configs/confirm_c_1p5b.yaml, seeds: [101, 102, 103, 104, 105, 106]}
+    r1_7b:   {config: configs/confirm_c_7b.yaml,   seeds: [101, 102, 103, 104]}
+  atlas: "native cue, coarse 128 / refine 32, K=2/8, gray-zone densification; computed only for candidate recipients and their donors (rule below)"
+  candidate_rule: >-
+    per problem: the longest correct completed trajectory is a candidate recipient if a different-seed correct completed
+    trajectory of the same problem is shorter (donor) and the candidate is >= 512 tokens; atlas for candidates and donors.
+recipients:
+  criteria: "correct, completed, stable t_s (tau 0.8, 2 points), t_s >= 64, OGap >= 384 (unchanged from v3)"
+  one_per_problem: true
+  target_n: 80
+  fallback: "7B only: if < 50 recipients qualify, generate 2 more seeds (105, 106) on the same problems; no criterion change"
+protocol:
+  script: scripts/57_rescue_matrix_v3.py
+  width: 32
+  gap: 32
+  continuations: 8
+  free_steps: 256
+  layers: {primary: "13-14", control: "20-27"}
+  conditions: [M0, M1, C1, C4, C2, C5, M4, M2, C1d, C1p]
+endpoints:
+  primary: "close_within_256 (mean over the 8 continuations per recipient)"
+  secondary: ["close_within_128", "close_within_64", "g_rel_mean_at_{16,32,64,128}"]
+hypotheses:
+  H1: {contrast: "M1 - M0 (13-14)", test: "one-sided >0"}
+  H2: {contrast: "M1 - C1 (13-14)", test: "one-sided >0"}
+  H3: {contrast: "C4 - M1 (13-14)", test: "TOST equivalence, bounds +-0.08"}
+  H4: {contrast: "C2 - M0 and C5 - M0 (13-14)", test: "TOST equivalence, bounds +-0.08 (both must pass)"}
+  H5: {contrast: "M1 - M0 (20-27)", test: "TOST equivalence, bounds +-0.08"}
+  secondary_contrasts: ["M4 - C1d", "M2 - C1p", "(M4 - M2) - (C1d - C1p)"]
+test: "paired sign-flip permutation over recipients (20000 draws, (b+1)/(B+1)); TOST via two one-sided sign-flip tests; bootstrap 95% CIs"
+decision:
+  H1_and_H2_pass: "persistence and same-problem component reported as confirmed"
+  H1_pass_H2_fail: "persistence confirmed as content-independent; same-problem component reported as not replicated"
+  H1_fail: "persistence reported as exploratory and not replicated"
+analysis_discipline:
+  - "No Confirm-C trajectory statistics (accuracy, OGap) are examined before the candidate list is fixed by the rule above."
+  - "Any deviation (crash, fewer recipients, changed K) is recorded under amendments with date, before unblinding the contrasts."
+  - "Global FDR (scripts/71_global_fdr.py) is reported for all exploratory contrasts run on Confirm-C, separately from H1-H5."
+amendments:
+  - date: 2026-10-25
+    status: "before any Confirm-C trajectory was analysed (only row counts were inspected)"
+    change: >-
+      Generation switched from one-trajectory-at-a-time (02_generate_natural_traces.py; measured ~16 trajectories/hour per
+      1.5B process and ~8/hour for 7B, i.e. >60 h per 7B shard) to batched generation (02b_generate_batched.py): 4 problems
+      x all seeds per HF generate call with left padding. Prompts, chat template, sampling parameters (T, top-p, 4096 cap)
+      and output schema are unchanged; the random stream is shared within a batch, so 'seed' is a label (101-106 / 101-104).
+      The partial outputs of the first runs (confirm_c_*_shard*_trajs.jsonl, 7-8 rows each) are not used.
+    outputs: ["results/behavioral/confirm_c_1p5b_trajs.jsonl", "results/behavioral/confirm_c_7b_trajs.jsonl"]

@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-10-18T11:35:01",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": "40946e6300b92c64f6c35bf7836d98c159472352",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "schema_version": "v3",
+  "experiment": "rescue_matrix_v3",
+  "model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+  "layers": "13-27|gap32",
+  "k": 4,
+  "width": 32,
+  "free_steps": 256,
+  "n_pairs": 48,
+  "pairs": "results/interventions/pairs_v3_1p5b_blk_gap32.jsonl",
+  "conditions": [
+    "M0",
+    "M1",
+    "M4",
+    "C1",
+    "C2",
+    "C5"
+  ],
+  "anchor": "mid-OGap",
+  "donor_window": "pre-close (end-1-w ± w)"
+}

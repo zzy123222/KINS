@@ -1,0 +1,29 @@
+experiment: protocol_v15_qwen3_mechanism
+models: [Qwen/Qwen3-4B (primary), Qwen/Qwen3-8B (secondary; expected n ~ 11, reported as underpowered if n < 30)]
+data: "Confirm-F (231 MATH-500 problems never used for Qwen3 interventions); recipients by the frozen build_pairs rule of
+       scripts/57_rescue_matrix_v3.py (same as plans v4/v7): 34 (4B) and 11 (8B) usable"
+layers:
+  write: "6-7"
+  late:  "26-35"
+  kv_mid: 22
+protocol: {k: 8, gap: 32, width: 32, free_steps: 256}
+runs:
+  A: "57_rescue_matrix_v3.py --layers 6-7 --conditions M0,M1,C1,C4 --answer-basis none"
+  B: "57_rescue_matrix_v3.py --layers 26-35 --conditions M0,M1 --answer-basis none"
+  C: "75_persistence_mechanism.py --layers 6-7 --mid 22 --conditions M0,M1,KVwin,KVgap,KVwinLo,KVwinHi,KVwinK,KVwinV"
+endpoints: {primary: close_within_256, secondary: [close_within_128]}
+hypotheses:
+  H1: "A: M1 - M0 > 0"
+  H2: "A: M1 - C1 > 0"
+  H3: "A: C4 - M1 equivalent to 0 (+-0.08)"
+  H4: "B: M1 - M0 equivalent to 0 (+-0.08)"
+  H5: "C: KVwin - M0 > 0"
+  H6: "C: KVgap - M0 equivalent to 0 (+-0.08)"
+  H7: "C: KVwinLo - M0 > 0"
+  H8: "C: KVwinHi - M0 equivalent to 0 (+-0.08)"
+  H9: "C: KVwin - max(KVwinK, KVwinV) > 0"
+test: "paired over recipients; superiority one-sided sign-flip; equivalence TOST with sign-flip at +-0.08; bootstrap 95% CI;
+       BH over H1-H9 per model (scripts/100_confirm_v15.py); n < 30 reported as underpowered"
+amendments:
+  - "2026-11-19 08:30: run A crashed at start (57_rescue_matrix_v3.py built the M2/C1p conditions even with --answer-basis none).
+     Fixed by building them only when a basis is given; no intervention row had been written. Protocol and analysis unchanged."

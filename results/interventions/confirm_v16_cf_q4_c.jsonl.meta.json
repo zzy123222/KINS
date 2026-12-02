@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-11-23T08:56:28",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": "31c036f08468e95885da359f0d66354eeddc802d",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "experiment": "counterfactual_answer_donor",
+  "model_id": "Qwen/Qwen3-4B",
+  "layers": "6-7",
+  "k": 8,
+  "gap": 32,
+  "delta": 7,
+  "n_pairs_used": 40
+}

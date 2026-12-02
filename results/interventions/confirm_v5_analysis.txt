@@ -1,0 +1,30 @@
+== results/interventions/confirm_v5_cf_15.jsonl: recipients 46
+  close_within_256 (PRIMARY): n=46 M0=0.166 M1=0.554 MW=0.079 C1=0.283
+    H1 M1-MW +0.476 [+0.375,+0.579] p=0.0000 q=0.0001 PASS
+    H2 M0-MW +0.087 [+0.016,+0.166] p=0.0160 q=0.0160 PASS
+    H3 M1-M0 +0.389 [+0.291,+0.492] p=0.0000 q=0.0001 PASS
+    (secondary) M1-C1 +0.272 [+0.174,+0.372]; MW-C1 -0.204
+  close_within_128: n=46 M0=0.060 M1=0.307 MW=0.016 C1=0.139
+    H1 M1-MW +0.291 [+0.196,+0.397] p=0.0000 q=0.0001 PASS
+    H2 M0-MW +0.043 [+0.008,+0.087] p=0.0217 q=0.0217 PASS
+    H3 M1-M0 +0.247 [+0.166,+0.337] p=0.0000 q=0.0001 PASS
+    (secondary) M1-C1 +0.168 [+0.079,+0.269]; MW-C1 -0.122
+  M0: closed continuations 61; copy of counterfactual 0.000; correct 0.574
+  M1: closed continuations 204; copy of counterfactual 0.000; correct 0.716
+  MW: closed continuations 29; copy of counterfactual 0.000; correct 0.552
+  C1: closed continuations 104; copy of counterfactual 0.000; correct 0.625
+== results/interventions/confirm_v5_cf_7.jsonl: recipients 40
+  close_within_256 (PRIMARY): n=40 M0=0.153 M1=0.531 MW=0.041 C1=0.372
+    H1 M1-MW +0.491 [+0.375,+0.606] p=0.0000 q=0.0001 PASS
+    H2 M0-MW +0.113 [+0.047,+0.191] p=0.0003 q=0.0003 PASS
+    H3 M1-M0 +0.378 [+0.284,+0.475] p=0.0000 q=0.0001 PASS
+    (secondary) M1-C1 +0.159 [+0.081,+0.241]; MW-C1 -0.331
+  close_within_128: n=40 M0=0.047 M1=0.275 MW=0.019 C1=0.188
+    H1 M1-MW +0.256 [+0.159,+0.359] p=0.0000 q=0.0001 PASS
+    H2 M0-MW +0.028 [+0.000,+0.062] p=0.0787 q=0.0787 fail
+    H3 M1-M0 +0.228 [+0.144,+0.322] p=0.0000 q=0.0001 PASS
+    (secondary) M1-C1 +0.087 [+0.025,+0.150]; MW-C1 -0.169
+  M0: closed continuations 49; copy of counterfactual 0.000; correct 0.163
+  M1: closed continuations 170; copy of counterfactual 0.000; correct 0.365
+  MW: closed continuations 13; copy of counterfactual 0.000; correct 0.231
+  C1: closed continuations 119; copy of counterfactual 0.000; correct 0.345

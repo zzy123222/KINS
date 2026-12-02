@@ -1,0 +1,2 @@
+cue_a,cue_b,n_common_checkpoints,q_mean_diff_b_minus_a,q_ci_low,q_ci_high,q_p_two_sided,n_traj,t_s_both_found,t_s_only_a,t_s_only_b,t_s_exact_agreement,t_s_pearson_r
+native,nl,3168,-0.06957070707070707,-0.07627840909090908,-0.06281447285353535,0.0,200,36,24,17,0.6111111111111112,0.9046946737329966

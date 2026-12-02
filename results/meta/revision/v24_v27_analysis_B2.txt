@@ -1,0 +1,94 @@
+== v24A confirm_v24_maskall_gpqa_q4.jsonl
+== results/interventions/confirm_v24_maskall_gpqa_q4.jsonl: trajectories 61
+  close_within_256 (PRIMARY): n=61 N0=0.428 MA=0.336 MC=0.428 MAall=0.256 MCall=0.432
+    H1 N0-MAall     +0.172 [+0.113,+0.236] p=0.0001 q=0.0001 PASS
+    H2 MCall-MAall  +0.176 [+0.113,+0.240] p=0.0001 q=0.0001 PASS
+    H3 MA-MAall     +0.080 [+0.029,+0.137] p=0.0021 q=0.0021 PASS
+  close_within_128: n=61 N0=0.189 MA=0.156 MC=0.193 MAall=0.119 MCall=0.162
+    H1 N0-MAall     +0.070 [+0.006,+0.131] p=0.0239 q=0.0358 PASS
+    H2 MCall-MAall  +0.043 [-0.004,+0.090] p=0.0527 q=0.0527 fail
+    H3 MA-MAall     +0.037 [+0.008,+0.070] p=0.0153 q=0.0358 PASS
+
+== v24A confirm_v24_maskall_gpqa_q8.jsonl
+== results/interventions/confirm_v24_maskall_gpqa_q8.jsonl: trajectories 3
+  close_within_256 (PRIMARY): n=3 N0=0.542 MA=0.250 MC=0.458 MAall=0.125 MCall=0.458
+    H1 N0-MAall     +0.417 [+0.000,+0.625] p=0.2487 q=0.3730 fail
+    H2 MCall-MAall  +0.333 [+0.000,+0.625] p=0.2475 q=0.3730 fail
+    H3 MA-MAall     +0.125 [+0.000,+0.375] p=0.5006 q=0.5006 fail
+  close_within_128: n=3 N0=0.375 MA=0.208 MC=0.333 MAall=0.042 MCall=0.333
+    H1 N0-MAall     +0.333 [+0.000,+0.875] p=0.2569 q=0.5123 fail
+    H2 MCall-MAall  +0.292 [+0.000,+0.875] p=0.5123 q=0.5123 fail
+    H3 MA-MAall     +0.167 [+0.000,+0.500] p=0.4992 q=0.5123 fail
+
+== v24B confirm_v24_self_gpqa_q4.jsonl
+== results/interventions/confirm_v24_self_gpqa_q4.jsonl: n=198, triggered 0.70, truncated 0.51
+   tokens natural 6203 commit 5217 (saving 15.9%; no overhead)
+   accuracy natural 0.348 commit 0.346 exit 0.348
+   truncated (101): commit accuracy 0.158, tokens 7111
+   triggered (139): commit acc 0.457 vs exit 0.460 vs natural 0.460
+   H1 tokens natural-commit       n=198 +986.384 [+786.610,+1197.786] p=0.0001 q=0.0003 PASS
+   H2 acc commit-natural > -0.05  n=198 -0.003 [-0.063,+0.058] p=0.0651 q=0.0976 fail
+   H3 acc commit-natural > 0      n=198 -0.003 [-0.061,+0.058] p=0.5642 q=0.5642 fail
+
+== v24B confirm_v24_self_gpqa_q8.jsonl
+== results/interventions/confirm_v24_self_gpqa_q8.jsonl: n=198, triggered 0.64, truncated 0.56
+   tokens natural 6348 commit 5596 (saving 11.8%; no overhead)
+   accuracy natural 0.354 commit 0.391 exit 0.389
+   truncated (110): commit accuracy 0.159, tokens 7464
+   triggered (126): commit acc 0.591 vs exit 0.587 vs natural 0.532
+   H1 tokens natural-commit       n=198 +751.576 [+569.088,+950.028] p=0.0001 q=0.0003 PASS
+   H2 acc commit-natural > -0.05  n=198 +0.038 [-0.015,+0.091] p=0.0006 q=0.0009 PASS
+   H3 acc commit-natural > 0      n=198 +0.038 [-0.013,+0.091] p=0.0887 q=0.0887 fail
+
+== v24C confirm_v24_insert_gpqa_q4.jsonl
+== results/interventions/confirm_v24_insert_gpqa_q4.jsonl: recipients 8
+
+== v25A confirm_v25_insert_l8.jsonl
+== results/interventions/confirm_v25_insert_l8.jsonl: recipients 29
+  close_within_512 (PRIMARY): N=0.599 A=0.733 W=0.150 U=0.487
+    H1 A-N +0.134 [+0.065,+0.216] n=29 p=0.0009 q=0.0009 PASS
+    H2 A-U +0.246 [+0.168,+0.323] n=29 p=0.0000 q=0.0001 PASS
+    H3 A-W +0.694 [+0.588,+0.794] n=20 p=0.0000 q=0.0001 PASS
+  close_within_256: N=0.194 A=0.379 W=0.019 U=0.095
+    H1 A-N +0.185 [+0.108,+0.267] n=29 p=0.0001 q=0.0001 PASS
+    H2 A-U +0.284 [+0.207,+0.362] n=29 p=0.0000 q=0.0001 PASS
+    H3 A-W +0.456 [+0.362,+0.556] n=20 p=0.0000 q=0.0001 PASS
+  tokens_to_close: N=389.547 A=319.948 W=490.550 U=427.103
+    H1 A-N -69.599 [-99.535,-41.169] n=29 p=0.0001 q=0.0001 PASS
+    H2 A-U -107.155 [-138.331,-77.379] n=29 p=0.0000 q=0.0001 PASS
+    H3 A-W -209.613 [-251.535,-173.193] n=20 p=0.0000 q=0.0001 PASS
+  N: closed continuations 139, accuracy among closed 0.799
+  A: closed continuations 170, accuracy among closed 0.888
+  W: closed continuations 24, accuracy among closed 0.792
+  U: closed continuations 113, accuracy among closed 0.867
+  W: copied inserted wrong value 0 of 24 closed
+
+== v25B confirm_v25_tmpl_l8.jsonl
+== results/interventions/confirm_v25_tmpl_l8.jsonl: recipients 29
+  close_within_512 (PRIMARY): N=0.599 A=0.733 A2=0.685 A3=0.552
+    H1 A2-N +0.086 [+0.009,+0.168] p=0.0379 q=0.0379 PASS
+    H2 A2-A3 +0.134 [+0.034,+0.233] p=0.0111 q=0.0167 PASS
+    H3 A-A3 +0.181 [+0.069,+0.306] p=0.0034 q=0.0103 PASS
+  close_within_256: N=0.194 A=0.379 A2=0.315 A3=0.198
+    H1 A2-N +0.121 [+0.056,+0.190] p=0.0011 q=0.0017 PASS
+    H2 A2-A3 +0.116 [+0.030,+0.194] p=0.0079 q=0.0079 PASS
+    H3 A-A3 +0.181 [+0.095,+0.272] p=0.0003 q=0.0010 PASS
+
+== v25D confirm_v25_maskall_l8.jsonl
+== results/interventions/confirm_v25_maskall_l8.jsonl: trajectories 103
+  close_within_256 (PRIMARY): n=103 N0=0.464 MA=0.359 MC=0.460 MAall=0.283 MCall=0.458
+    H1 N0-MAall     +0.181 [+0.123,+0.239] p=0.0001 q=0.0001 PASS
+    H2 MCall-MAall  +0.175 [+0.121,+0.231] p=0.0001 q=0.0001 PASS
+    H3 MA-MAall     +0.076 [+0.044,+0.112] p=0.0001 q=0.0001 PASS
+  close_within_128: n=103 N0=0.273 MA=0.200 MC=0.271 MAall=0.132 MCall=0.284
+    H1 N0-MAall     +0.141 [+0.083,+0.203] p=0.0001 q=0.0001 PASS
+    H2 MCall-MAall  +0.152 [+0.093,+0.211] p=0.0001 q=0.0001 PASS
+    H3 MA-MAall     +0.068 [+0.038,+0.102] p=0.0001 q=0.0001 PASS
+
+ data    model method   n  acc_method  tokens_method  acc_commit  tokens_commit  acc_natural   diff  p_noninf  p_sup  q_noninf  q_sup
+ MATH Qwen3-4B  trace 150       0.707        888.573       0.683       2292.433        0.593 -0.023     0.233  0.770     0.466  0.770
+ MATH Qwen3-8B  trace 150       0.707        976.920       0.693       2417.400        0.553 -0.013     0.184  0.662     0.245  0.662
+ MATH Qwen3-8B   dtsr 150       0.560       2859.653       0.693       2417.400        0.553  0.133     0.000  0.000     0.000  0.000
+GSM8K Qwen3-4B  trace 300       0.820        630.790       0.907       1300.428        0.890  0.087     0.000  0.000     0.000  0.000
+GSM8K Qwen3-8B  trace 300       0.877        715.027       0.903       1588.725        0.870  0.027     0.000  0.086     0.000  0.086
+GSM8K Qwen3-8B   dtsr 300       0.870       1707.290       0.903       1588.725        0.870  0.033     0.000  0.010     0.000  0.014

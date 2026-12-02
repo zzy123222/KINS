@@ -1,0 +1,31 @@
+experiment: discovery_a
+frozen_at: "____-__-__"
+primary:
+  cue: native
+  tau: 0.80
+  stop_horizon_H: 64
+  beta_prior: uniform
+  sufficiency_stability_points: 2
+  alpha_grid: [-2, -1, -0.5, 0, 0.5, 1, 2]
+  intervention_window: [-32, 32]
+layer_selection:
+  rule: "S/G test AUROC 最高层 + 相邻层；不选最后一层；粗筛每 2-4 层"
+  S_layer: __
+  G_layer: __
+exclusions:
+  - "自然轨迹 finish_reason=length 的样本不进入 stop-gate 标签与主 OGap 统计（单独报告）"
+  - "verifier 人工复核一致率 >=98% 后才解锁全量 atlas"
+endpoints:
+  primary_1: "reasoning token 数变化（paired median，problem 级 bootstrap 95% CI）"
+  primary_2: "t_s 后 time-to-stop / stop hazard"
+  safety: "最终准确率变化（exact McNemar），下降 <=2pp"
+  specificity: "主方向效应超出 20 个 norm-matched orthogonal 随机方向的 null 分布（empirical p）"
+  dose_response: "效应随 alpha 单调或近似单调；报告 Length-Accuracy frontier 与语言退化"
+  rescue: "matched window patch；answer-residualized 版本必须保留核心效应；off-window / random donor 对照"
+  pathway: "S_KO+G_OE rescue 且 S_OE+G_KO 不 rescue（配对 rescue score + bootstrap CI）"
+statistics:
+  bootstrap_reps: 2000
+  fdr: BH_q0.05
+  multiple_layers_alphas: BH-FDR
+  direction_variants: ["raw", "answer_residualized"]
+random_directions: 20

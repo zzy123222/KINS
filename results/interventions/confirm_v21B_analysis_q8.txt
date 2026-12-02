@@ -1,0 +1,5 @@
+== results/interventions/confirm_v21_budget_g_q8.jsonl: n=300, budget 1589, forced 0.36
+   accuracy natural 0.870  budget-forcing 0.858  self-commit (v18) 0.903
+   tokens budget-forcing 1227  self-commit 1589
+   H1 v18 - budget        +0.045 [+0.012,+0.080] p=0.0064 q=0.0128 PASS
+   H2 budget - natural    -0.012 [-0.047,+0.022] p=0.7783 q=0.7783 fail

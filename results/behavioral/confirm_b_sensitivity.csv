@@ -1,0 +1,15 @@
+knob,prior,value,t_s_found_rate,median_gap,frac_gap_gt128,frac_correct,C2W_rate,W2C_rate,C2C_rate,W2W_rate,stop_label_positive_rate,n_checkpoints
+tau,uniform,0.7,0.7533333333333333,930.0,0.8628318584070797,0.69,,,,,,
+tau,uniform,0.8,0.6666666666666666,870.0,0.72,0.69,,,,,,
+tau,uniform,0.9,0.5533333333333333,714.0,0.6807228915662651,0.69,,,,,,
+drop_threshold,uniform,0.5,,,,,0.1,0.64,0.0,0.21,,
+stop_horizon,uniform,32.0,,,,,,,,,0.07534967664310423,6649.0
+stop_horizon,uniform,64.0,,,,,,,,,0.10753496766431042,6649.0
+stop_horizon,uniform,128.0,,,,,,,,,0.1531057301849902,6649.0
+tau,jeffreys,0.7,0.7533333333333333,930.0,0.8628318584070797,0.69,,,,,,
+tau,jeffreys,0.8,0.73,919.0,0.8264840182648402,0.69,,,,,,
+tau,jeffreys,0.9,0.5533333333333333,714.0,0.6807228915662651,0.69,,,,,,
+drop_threshold,jeffreys,0.5,,,,,0.13333333333333333,0.36,0.3,0.17666666666666667,,
+stop_horizon,jeffreys,32.0,,,,,,,,,0.07534967664310423,6649.0
+stop_horizon,jeffreys,64.0,,,,,,,,,0.10753496766431042,6649.0
+stop_horizon,jeffreys,128.0,,,,,,,,,0.1531057301849902,6649.0

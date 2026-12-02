@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-11-29T23:22:59",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": "a5188c45eba65f230fdcff05e235a7ed8f05f733",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "experiment": "gpqa_qwen3_4b",
+  "model_id": "Qwen/Qwen3-4B",
+  "cue": "native",
+  "cue_text": "\n</think>\n",
+  "prior": "uniform",
+  "rollout_mode": "cached",
+  "n_forced_rollouts": 14026,
+  "out": "results/prefix_sufficiency/gpqa_q4_native.jsonl"
+}

@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-11-17T14:13:53",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": "ba05a96b3484f2430cf63e734523aec87409378d",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "experiment": "confirm_c_qwen3_4b",
+  "model_id": "Qwen/Qwen3-4B",
+  "n_problems": 231,
+  "seeds": [
+    103,
+    104
+  ],
+  "sampling": "batched (plan v4 amendment 1)"
+}

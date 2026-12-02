@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-10-21T10:51:14",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": "3864e537b61523b035b89c0a388321798c70b0ae",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "experiment": "base_qwen25math_1p5b_confirmB",
+  "model_id": "Qwen/Qwen2.5-Math-1.5B",
+  "cue": "nl",
+  "cue_text": "\n\nStop reasoning now. Based on your work so far, provide only the final answer. Put the final answer in \\boxed{...}.",
+  "prior": "uniform",
+  "rollout_mode": "cached",
+  "n_forced_rollouts": 11058,
+  "out": "results/prefix_sufficiency/base_qwen25math_confirmB_nl.jsonl"
+}

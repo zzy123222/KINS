@@ -1,0 +1,8 @@
+== results/interventions/confirm_v21_self_g_q4.jsonl: n=300, triggered 0.91, truncated 0.09
+   tokens natural 1553 commit 1300 (saving 16.3%; no overhead)
+   accuracy natural 0.890 commit 0.907 exit 0.883
+   truncated (26): commit accuracy 0.365, tokens 3341
+   triggered (272): commit acc 0.912 vs exit 0.886 vs natural 0.893
+   H1 tokens natural-commit       n=300 +252.638 [+199.566,+308.850] p=0.0001 q=0.0001 PASS
+   H2 acc commit-natural > -0.05  n=300 +0.017 [-0.007,+0.040] p=0.0001 q=0.0001 PASS
+   H3 acc commit-natural > 0      n=300 +0.017 [-0.005,+0.040] p=0.1059 q=0.1059 fail

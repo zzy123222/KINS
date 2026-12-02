@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/zzy/Public_Analysis/CS_mech_2/llm-deliberation-mechanism-code/scripts/100_confirm_v15.py", line 30, in <module>
+    A, Bl, C = piv(f"{I}confirm_{TAG}_A_{m}.jsonl", ep), piv(f"{I}confirm_{TAG}_B_{m}.jsonl", ep), piv(f"{I}confirm_{TAG}_C_{m}.jsonl", ep)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zzy/Public_Analysis/CS_mech_2/llm-deliberation-mechanism-code/scripts/100_confirm_v15.py", line 10, in piv
+    d = pd.DataFrame([json.loads(l) for l in open(f)])
+                                             ^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/interventions/confirm_results/interventions/confirm_v26_B_q8.jsonl_A_results/interventions/confirm_v26_A_q8.jsonl.jsonl'

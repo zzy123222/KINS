@@ -1,0 +1,15 @@
+experiment: protocol_v20_base_vs_thinking
+models: [Qwen/Qwen3-4B, Qwen/Qwen3-4B-Base]
+data: "Confirm-C Qwen3-4B trajectories and native atlas; recipients by select_recipients (as plan v13), one per problem, max 150;
+       the same thinking-model trajectory is teacher-forced into both models"
+protocol: {k: 4, free_steps: 512, conditions: [N, A, W, U]}
+endpoints: {primary: "g_rel_first16 (relative </think> logit, mean over the first 16 free steps)", secondary: [g_rel_mean_at_0, close_within_512]}
+hypotheses:
+  H1: "thinking model: A - N > 0"
+  H2: "base model: A - N > 0"
+  H3: "interaction: (A - N)_thinking - (A - N)_base != 0 (two-sided)"
+  H4: "thinking model: A - W > 0;  H5: base model: A - W > 0"
+test: "paired over recipients; sign-flip (one-sided H1, H2, H4, H5; two-sided H3); bootstrap 95% CI; BH over H1-H5"
+interpretation: "H1 & H2 with H3 n.s.: the effect is inherited from pretraining; H1 & H3 with thinking > base: post-training creates or
+                 amplifies it; reported unconditionally"
+amendments: []

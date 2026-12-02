@@ -1,0 +1,12 @@
+experiment: protocol_v14_maskall_qwen3
+models: [Qwen/Qwen3-4B, Qwen/Qwen3-8B]
+data: "Confirm-F: MATH-500 problems not in Confirm-C (never run on Qwen3), seeds 101-102, 4096-token cap"
+script: "scripts/84_answer_mask_necessity.py --anchor last --mask-all --max-n 150 (K=8, 256 free steps)"
+conditions: [N0, MA, MC, MAall, MCall]
+endpoints: {primary: close_within_256, secondary: [close_within_128]}
+hypotheses:
+  H1: "N0 - MAall > 0"
+  H2: "MCall - MAall > 0"
+  H3: "MA - MAall > 0"
+test: "one-sided paired sign-flip, bootstrap 95% CI over trajectories, BH over H1-H3 per model (scripts/98_confirm_v14.py); n < 30 underpowered"
+amendments: []

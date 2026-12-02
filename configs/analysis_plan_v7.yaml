@@ -1,0 +1,14 @@
+experiment: protocol_v7_cache_route
+data: "plan v4 recipients on Confirm-C (same selection: 57/75 build_pairs, max 80 pairs)"
+script: scripts/75_persistence_mechanism.py
+protocol: {layers: "13-14", width: 32, gap: 32, k: 8, free_steps: 256,
+           conditions: [M0, M1, KVwin, KVgap, KVwinLo, KVwinHi, KVwinK, KVwinV]}
+endpoints: {primary: close_within_256, secondary: [close_within_128]}
+hypotheses:
+  H1: {contrast: "KVwin - M0", test: "one-sided > 0 (window K/V alone carry the effect)"}
+  H2: {contrast: "KVgap - M0", test: "TOST +-0.08 (no relay through gap tokens)"}
+  H3: {contrast: "KVwinLo - M0", test: "one-sided > 0 (layers 14-19 suffice)"}
+  H4: {contrast: "KVwinHi - M0", test: "TOST +-0.08 (layers 20-27 do not)"}
+  H5: {contrast: "KVwinK - M0 and KVwinV - M0", test: "both one-sided < KVwin - M0 by sign-flip on (KVwin - KVwinK) and (KVwin - KVwinV) > 0"}
+test: "paired sign-flip, 20000 draws, (b+1)/(B+1); TOST = max of two one-sided tests; BH over H1-H5 (H5 p = max of its two tests)"
+amendments: []

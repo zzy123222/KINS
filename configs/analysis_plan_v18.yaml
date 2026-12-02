@@ -1,0 +1,17 @@
+experiment: protocol_v18_self_commit
+models: [Qwen/Qwen3-4B, Qwen/Qwen3-8B]
+data: "Confirm-F (Qwen3 trajectories, seeds 101-102 file confirm_f_q*_trajs.jsonl), one per problem in frozen stable_seed order,
+       ALL outcomes; n = 150 per model; never used for any insertion/commit policy"
+policy: {trigger: "first in-reasoning \\boxed{X} or 'answer is X'", inserted: "So the final answer is \\boxed{X}.", k_cont: 2, free_steps: 1024}
+hypotheses:
+  H1: "token saving: mean(natural_tokens - commit_tokens) > 0"
+  H2: "accuracy non-inferiority: mean(commit_correct - natural_correct) > -0.05"
+  H3: "accuracy gain: mean(commit_correct - natural_correct) > 0"
+test: "paired over trajectories; one-sided sign-flip (shifted by 0.05 for H2); bootstrap 95% CI; BH over H1-H3 per model
+       (scripts/109_confirm_v18.py); secondary: commit vs exit among triggered, accuracy among truncated"
+amendments:
+  - "2026-11-24: before any trajectory was processed (no output row written), the 'answer is X' extractor was found to truncate
+     non-numeric answers (e.g. '(3, pi/2)' -> '3'); it now takes the statement up to the end of the sentence (<= 60 chars).
+     Runs were stopped and restarted; protocol, hypotheses and analysis unchanged.
+     Correction: one Qwen3-4B process from the first launch had already written 5 rows with the faulty extractor; it was killed and
+     the rows moved, unanalysed, to results/interventions/discarded/. The corrected run processes those 5 trajectories again."

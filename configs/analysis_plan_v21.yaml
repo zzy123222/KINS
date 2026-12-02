@@ -1,0 +1,13 @@
+experiment: protocol_v21_gsm8k_and_baselines
+models: [Qwen/Qwen3-4B, Qwen/Qwen3-8B]
+data:
+  gsm8k: "Confirm-G: first 300 problems of data/processed/confirm_e_gsm8k_problems.jsonl (never run on Qwen3), seed 101, 4096 cap"
+  math: "the plan-v18 trajectories (Confirm-F) for the DEER comparison"
+parts:
+  A: "self-statement commit on GSM8K (scripts/108_self_commit.py, n = 300): H1 tokens saved > 0; H2 accuracy non-inferior (-0.05); H3 accuracy gain > 0"
+  B: "budget forcing at the matched mean budget on GSM8K (scripts/111_budget_forcing.py): H4 commit - budget > 0 (accuracy)"
+  C: "DEER-style early exit (scripts/113_deer_baseline.py, lambda 0.95, 'Wait' transition points), on GSM8K and MATH:
+      H5 accuracy non-inferiority of self-statement commit vs DEER (margin -0.05); tokens compared descriptively"
+test: "paired over trajectories; one-sided sign-flip (shifted for non-inferiority); bootstrap 95% CI; BH over H1-H5 per model and dataset
+       (scripts/109_confirm_v18.py, 112_confirm_v19.py, 116_confirm_v21.py)"
+amendments: []

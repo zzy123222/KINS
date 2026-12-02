@@ -1,0 +1,24 @@
+== R1-1.5B: n=150 latency median 602, frac latency<=256 0.21; marker restatements after first: median 4, mean 5.0
+   all              n=150 N0=0.172 MA=0.116 MC=0.180 N0-MA=+0.057 [+0.021,+0.094]
+   latency<=256     n= 31 N0=0.520 MA=0.339 MC=0.556 N0-MA=+0.181 [+0.069,+0.298]
+   latency>256      n=119 N0=0.082 MA=0.058 MC=0.082 N0-MA=+0.024 [-0.007,+0.056]
+   restate<=median  n= 84 N0=0.253 MA=0.170 MC=0.265 N0-MA=+0.083 [+0.036,+0.134]
+   restate>median   n= 66 N0=0.070 MA=0.047 MC=0.072 N0-MA=+0.023 [-0.023,+0.070]
+== R1-7B: n=150 latency median 672, frac latency<=256 0.19; marker restatements after first: median 4, mean 5.1
+   all              n=150 N0=0.193 MA=0.141 MC=0.183 N0-MA=+0.052 [+0.018,+0.086]
+   latency<=256     n= 28 N0=0.643 MA=0.442 MC=0.634 N0-MA=+0.201 [+0.098,+0.308]
+   latency>256      n=122 N0=0.090 MA=0.072 MC=0.080 N0-MA=+0.018 [-0.011,+0.047]
+   restate<=median  n= 78 N0=0.303 MA=0.212 MC=0.282 N0-MA=+0.091 [+0.050,+0.136]
+   restate>median   n= 72 N0=0.075 MA=0.064 MC=0.076 N0-MA=+0.010 [-0.038,+0.056]
+== Qwen3-4B: n=144 latency median 876, frac latency<=256 0.14; marker restatements after first: median 12, mean 14.7
+   all              n=144 N0=0.126 MA=0.095 MC=0.133 N0-MA=+0.030 [+0.007,+0.056]
+   latency<=256     n= 20 N0=0.669 MA=0.550 MC=0.713 N0-MA=+0.119 [-0.006,+0.263]
+   latency>256      n=124 N0=0.038 MA=0.022 MC=0.039 N0-MA=+0.016 [+0.000,+0.033]
+   restate<=median  n= 78 N0=0.179 MA=0.146 MC=0.194 N0-MA=+0.034 [-0.003,+0.072]
+   restate>median   n= 66 N0=0.062 MA=0.036 MC=0.061 N0-MA=+0.027 [+0.000,+0.062]
+== Qwen3-8B: n=141 latency median 1018, frac latency<=256 0.10; marker restatements after first: median 10, mean 13.9
+   all              n=141 N0=0.103 MA=0.101 MC=0.098 N0-MA=+0.002 [-0.025,+0.027]
+   latency<=256     n= 14 N0=0.598 MA=0.554 MC=0.589 N0-MA=+0.045 [-0.107,+0.170]
+   latency>256      n=127 N0=0.048 MA=0.051 MC=0.043 N0-MA=-0.003 [-0.028,+0.021]
+   restate<=median  n= 75 N0=0.155 MA=0.163 MC=0.157 N0-MA=-0.008 [-0.050,+0.032]
+   restate>median   n= 66 N0=0.044 MA=0.030 MC=0.030 N0-MA=+0.013 [-0.015,+0.038]

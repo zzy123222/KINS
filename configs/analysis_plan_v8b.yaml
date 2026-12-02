@@ -1,0 +1,7 @@
+experiment: protocol_v8b_gsm8k_extension
+data: {problems: data/processed/confirm_e_gsm8k_problems.jsonl, note: "all GSM8K test problems not used in any earlier cohort (915)"}
+protocol: "identical to plan v8 (generation, selection, conditions, K=8, endpoints); candidate cap 600"
+hypotheses: "identical to plan v8 (A1-A2, B1-B4)"
+primary_analysis: "v8 + v8b pooled (one recipient/trajectory per problem; problems are disjoint); v8b alone reported as secondary"
+test: "one-sided paired sign-flip; one BH family per model over A1-A2, B1-B4; parts with n < 30 reported as underpowered"
+amendments: []

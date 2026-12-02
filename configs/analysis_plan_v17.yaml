@@ -1,0 +1,13 @@
+experiment: protocol_v17_commit_decoding
+models: [R1-Distill-Qwen-1.5B, R1-Distill-Qwen-7B, Qwen3-4B, Qwen3-8B]
+data: "Confirm-C trajectories, one per problem in frozen stable_seed order, ALL outcomes (correct, wrong, truncated); n = 120 per model"
+policy: {step: 512, k: 4, tau: 3, k_cont: 2, free_steps: 1024, rollout_max_new: 384, inserted: "So the final answer is \\boxed{X}."}
+outcomes: "per trajectory: natural tokens/correctness; commit tokens/correctness averaged over k_cont; early-exit reference"
+hypotheses:
+  H1: "token saving: mean(natural_tokens - commit_tokens) > 0"
+  H2: "accuracy non-inferiority: mean(commit_correct - natural_correct) > -0.05"
+  H3: "the commit statement adds accuracy over stopping at the same point: mean(commit_correct - exit_correct) > 0 among triggered"
+test: "paired over trajectories; one-sided sign-flip (H1, H3) and shifted sign-flip for non-inferiority (H2); bootstrap 95% CI;
+       BH over H1-H3 per model; pooled random-effects estimate across the four models reported descriptively"
+secondary: "rollout overhead included (net token saving); rescue rate among truncated trajectories; trigger rate"
+amendments: []

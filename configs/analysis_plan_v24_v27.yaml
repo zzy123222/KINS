@@ -1,0 +1,51 @@
+v24_gpqa_non_math:
+  question: "Do necessity of the model's own answer statements and self-statement commit generalise to a non-mathematical domain?"
+  data: "GPQA-Diamond (198 graduate-level biology/chemistry/physics multiple-choice questions; fingertap/GPQA-Diamond); answer_type choice"
+  models: [Qwen3-4B, Qwen3-8B]
+  A_mask_all: {script: "84_answer_mask_necessity.py --anchor last --mask-all --max-n 150", analysis: "98_confirm_v14.py", hypotheses: "as v14 H1-H3"}
+  B_self_commit: {script: "108_self_commit.py --n 198", analysis: "109_confirm_v18.py", hypotheses: "as v18 H1-H3"}
+  C_insertion: {script: "03 atlas on correct trajectories; 92_answer_insertion.py --max-n 100", analysis: "94_confirm_v9.py", hypotheses: "as v9", order: last}
+v25_llama_architecture:
+  question: "Does the behavioural account hold in a non-Qwen architecture?"
+  model: "DeepSeek-R1-Distill-Llama-8B (Llama-3.1 architecture, 32 layers), local copy at /home/zzy/Public_Analysis/CS_mech_2/models"
+  data: "Confirm-C (266 MATH-500 problems), seeds 101-102, 4096-token cap"
+  A_insertion: {script: "92_answer_insertion.py --max-n 100", analysis: "94_confirm_v9.py", hypotheses: "as v9 H1-H3"}
+  B_wording: {script: "92_answer_insertion.py --templates --max-n 100", analysis: "95_confirm_v10.py", hypotheses: "as v10"}
+  C_commit_templates: {script: "92_answer_insertion.py --commit-set --max-n 100", analysis: "131_confirm_v22.py", hypotheses: "as v22 H1-H3"}
+  D_mask_all: {script: "84_answer_mask_necessity.py --anchor last --mask-all --max-n 150", analysis: "98_confirm_v14.py", hypotheses: "as v14"}
+v26_qwen3_8b_mechanism_power:
+  question: "Replicate plan v15 in Qwen3-8B with adequate power (target >= 30 recipients)."
+  data: "Confirm-F, six additional seeds (107-112) for Qwen3-8B, new atlas on candidates; recipients pooled with the plan-v15 ones"
+  scripts: "57_rescue_matrix_v3.py (A: L6-7; B: L26-35), 75_persistence_mechanism.py (C: cache route, --mid 22)"
+  analysis: "100_confirm_v15.py, hypotheses H1-H9 of plan v15 unchanged"
+v27_recent_baselines:
+  question: "Is self-statement commit more accurate than recent early-exit methods on the same trajectories?"
+  methods:
+    TRACE: "Li et al., ACL 2026 Findings: at Wait/But/Alternatively, induced answer + certainty; exit when alpha*freq+(1-alpha)*conf >= 0.8 over the last k=5 checks (alpha 0.7), as in the authors' code"
+    DTSR-style: "Xiang et al., ACL 2026: at reflection signals the model rates the sufficiency of its reasoning (0-10); exit when expected rating/10 >= 0.8 (our prompt; the authors' template is approximated)"
+  data: "plan-v18 MATH (Confirm-F) and plan-v21 GSM8K trajectories, Qwen3-4B and Qwen3-8B"
+  script: "113_deer_baseline.py --method trace|dtsr"
+  hypotheses:
+    H1: "accuracy(self-commit) - accuracy(method) > -0.05 (non-inferiority), per model, dataset and method"
+    H2: "accuracy(self-commit) - accuracy(method) > 0 (superiority)"
+  analysis: "134_confirm_v24_v27.py; paired sign-flip, BH per model and dataset"
+amendments:
+  - date: 2026-11-28
+    before_analysis_of: [v24 GPQA, v26, v27 Qwen3-4B]
+    change: "Qwen3-8B batched generation ran out of GPU memory (CUDA OOM, 4 problems x 2-6 seeds per batch at 8192/4096 tokens; no data
+      lost, generation resumes). Re-queued with 1 (GPQA 8B), 2 (GPQA 4B, v26) problems per batch and expandable CUDA segments
+      (scripts/v24_v27_queue2.sh). Protocol, hypotheses and analyses unchanged."
+  - date: 2026-11-28
+    change: "DTSR-style baseline exited in 1 of 150 (MATH) and 0 of 300 (GSM8K) Qwen3-8B trajectories, so with our approximated prompt it
+      reduces to natural decoding and is not a faithful replication of DTSR; it is reported as such and not run for Qwen3-4B. No threshold
+      is tuned post hoc."
+
+  - date: 2026-11-29
+    before_analysis_of: [v24 GPQA masking, Qwen3-8B]
+    change: "GPQA masking in Qwen3-8B ran out of GPU memory (prefixes up to 8k tokens with K=8 continuations prefilled together; 3 of
+      the trajectories were completed before the failure and are kept). The remaining trajectories run the K=8 continuations in chunks of
+      2 (scripts/84 --k-chunk 2; chunk c uses seed+c, identical across conditions). K, conditions, endpoints and analysis are unchanged."
+  - date: 2026-11-30
+    change: "Bug fix in the chunk merge of amendment 2 (a summary statistic undefined in one chunk raised a TypeError; no row was
+      written by a failed call). merge_chunks() now concatenates lists and averages each numeric entry over the chunks where it is
+      defined; unit test tests/test_merge_chunks.py. Rows already written are unaffected (closure endpoints are equal-weight means)."

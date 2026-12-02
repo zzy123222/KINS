@@ -1,0 +1,5 @@
+== results/interventions/confirm_v19_budget_q4.jsonl: n=150, budget 2292, forced 0.57
+   accuracy natural 0.593  budget-forcing 0.447  self-commit (v18) 0.683
+   tokens budget-forcing 1967  self-commit 2292
+   H1 v18 - budget        +0.237 [+0.170,+0.307] p=0.0001 q=0.0002 PASS
+   H2 budget - natural    -0.147 [-0.203,-0.093] p=1.0000 q=1.0000 fail

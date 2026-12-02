@@ -1,0 +1,8 @@
+experiment: protocol_v11_gsm8k_insertion
+data: "pooled Confirm-D + Confirm-E GSM8K trajectories and native atlas (candidates only); select_recipients, one per problem, max 150"
+script: scripts/92_answer_insertion.py
+protocol: {k: 8, free_steps: 512, answer_steps: 256, conditions: [N, A, W, U]}
+endpoints: {primary: close_within_512, secondary: [close_within_256, tokens_to_close]}
+hypotheses: {H1: "A - N > 0", H2: "A - U > 0", H3: "A - W > 0"}
+test: "one-sided paired sign-flip, BH over H1-H3 per model; n < 30 reported as underpowered"
+amendments: []

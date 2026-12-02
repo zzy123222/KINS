@@ -1,0 +1,68 @@
+# KINS: Knowing Is Not Stopping
+
+Code for the study "Knowing is not stopping: A causal study of answer-commitment signals in reasoning language models".
+
+Reasoning language models can answer long before they stop thinking. This repository contains the code used to measure forced-answer sufficiency along natural reasoning trajectories, to intervene on the models' own trajectories (residual-state writing, key-value cache editing, attention masking and text insertion), to evaluate decoding rules derived from the results, and to run the pre-registered statistical analyses.
+
+## Models and data
+
+- DeepSeek-R1-Distill-Qwen-1.5B and 7B, DeepSeek-R1-Distill-Llama-8B, Qwen3-4B and Qwen3-8B (thinking mode), Qwen3-4B-Base
+- MATH-500, GSM8K and GPQA-Diamond
+
+## Data and results
+
+All data and results of the study are in this repository:
+
+- `data/processed/`: the MATH-500 and GSM8K problem sets of every cohort
+- `results/behavioral/`: natural reasoning trajectories (`*_trajs.jsonl.gz`)
+- `results/prefix_sufficiency/`: forced-answer sufficiency atlases
+- `results/interventions/`: outputs of the pre-registered experiments (plans v4 to v29) and of the exploratory experiments reported in the paper
+- `results/meta/`: synthesis tables (`meta_tests.csv`, `meta_claims.csv`) and the revision analyses (`revision/`)
+- `results/probes_*`, `results/closing_state/`: probe and closing-state result tables
+
+Figures are not stored; they are drawn from these files by the figure scripts in `scripts/`. Intermediate files (generation shards, candidate lists, intervention pair lists) are not stored either; they are rebuilt by the pipeline.
+
+Large JSON-lines files are gzip-compressed. Decompress them before running the analysis scripts:
+
+```bash
+find results -name "*.jsonl.gz" -exec gunzip -k {} +
+```
+
+GPQA-Diamond questions and the GPQA reasoning trajectories are not included, following the dataset authors' request not to publish its examples in plain text; the GPQA intervention and decoding outputs, which contain no question text, are included, and the problem file can be rebuilt with `scripts/133_prepare_gpqa.py` from the public dataset.
+
+## Layout
+
+- `src/llm_mech/`: generation, answer verification, prefix sufficiency, continuation with state and cache interventions, statistics
+- `scripts/`: numbered pipeline steps (generation, sufficiency atlases, interventions, decoding policies, confirmatory analyses, figures)
+- `configs/`: model and experiment configurations, and the frozen analysis plans (`analysis_plan_v*.yaml`)
+- `tests/`: unit tests
+
+## Installation
+
+```bash
+conda env create -f environment.lock.yml
+pip install -e .
+```
+
+or `pip install -r requirements.txt` with Python 3.10 or later.
+
+## Typical pipeline
+
+```bash
+python scripts/02b_generate_batched.py --config configs/confirm_c_qwen3_4b.yaml --problems data/processed/confirm_c_problems.jsonl --out results/behavioral/confirm_c_q4_trajs.jsonl
+python scripts/03_build_prefix_atlas.py --config configs/confirm_c_qwen3_4b.yaml --trajectories results/behavioral/confirm_c_q4_trajs.jsonl --cue native --out results/prefix_sufficiency/confirm_c_q4_native.jsonl
+python scripts/92_answer_insertion.py --config configs/confirm_c_qwen3_4b.yaml --trajectories results/behavioral/confirm_c_q4_trajs.jsonl --prefix-atlas results/prefix_sufficiency/confirm_c_q4_native.jsonl --out results/interventions/insert_q4.jsonl
+python scripts/94_confirm_v9.py results/interventions/insert_q4.jsonl
+```
+
+Each confirmatory experiment has a frozen plan in `configs/` and a matching analysis script in `scripts/`.
+
+## Tests
+
+```bash
+pytest -q
+```
+
+## License
+
+MIT

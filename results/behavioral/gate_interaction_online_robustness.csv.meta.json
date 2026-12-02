@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-10-16T10:13:09",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": "bc4c14974796c813dc62f5c27c467b441263a149",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "rows": "completed correct",
+  "progress_measures": [
+    "pos_final",
+    "pos_abs",
+    "pos_log",
+    "pos_cap",
+    "n_verify"
+  ],
+  "cluster_unit": "problem_id",
+  "centered": true,
+  "verify_regex": "\\b(wait|let me (?:double[- ]?)?check|let me verify|double[- ]check|verify|re-?examine|hold on|but let me|let me make sure|confirm)\\b"
+}

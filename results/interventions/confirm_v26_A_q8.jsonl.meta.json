@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-11-30T18:31:13",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": "f352342c7398c2befd55615ec58c7a6b6e172bd2",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "schema_version": "v3",
+  "experiment": "rescue_matrix_v3",
+  "model_id": "Qwen/Qwen3-8B",
+  "layers": "6-7|gap32",
+  "k": 8,
+  "width": 32,
+  "free_steps": 256,
+  "n_pairs": 27,
+  "pairs": "results/interventions/pairs_v26_q8.jsonl",
+  "conditions": [
+    "M0",
+    "M1",
+    "C1",
+    "C4"
+  ],
+  "anchor": "mid-OGap",
+  "donor_window": "pre-close (end-1-w ± w)"
+}

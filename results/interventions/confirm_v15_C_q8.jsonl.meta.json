@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-11-19T10:43:12",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": "ae88b07991de8b3b4a379d42b5fbca6165c752cd",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "experiment": "persistence_mechanism",
+  "model_id": "Qwen/Qwen3-8B",
+  "layers": "6-7|gap32|mech",
+  "k": 8,
+  "width": 32,
+  "gap": 32,
+  "n_pairs": 11,
+  "conditions": [
+    "M0",
+    "M1",
+    "KVwin",
+    "KVgap",
+    "KVwinLo",
+    "KVwinHi",
+    "KVwinK",
+    "KVwinV"
+  ]
+}

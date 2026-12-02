@@ -1,0 +1,20 @@
+== 7_v8b_only close_within_256 part A: n=76 N0=0.273 MA=0.171 MC=0.260
+== 7_v8b_only close_within_256 part B: n=30 M0=0.292 M1=0.546 MW=0.275 C1=0.371
+     M0: closed 70, copy of counterfactual 0.000
+     M1: closed 131, copy of counterfactual 0.000
+     MW: closed 66, copy of counterfactual 0.000
+     C1: closed 89, copy of counterfactual 0.000
+    A1 N0-MA  +0.102 [+0.054,+0.151] p=0.0000 q=0.0001 PASS
+    A2 MC-MA  +0.089 [+0.044,+0.132] p=0.0002 q=0.0003 PASS
+    B1 M1-M0  +0.254 [+0.163,+0.350] p=0.0000 q=0.0001 PASS
+    B2 M1-C1  +0.175 [+0.075,+0.279] p=0.0008 q=0.0010 PASS
+    B3 M1-MW  +0.271 [+0.154,+0.379] p=0.0001 q=0.0002 PASS
+    B4 M0-MW  +0.017 [-0.096,+0.129] p=0.4155 q=0.4155 fail
+== 7_v8b_only close_within_128 part A: n=76 N0=0.087 MA=0.066 MC=0.077
+== 7_v8b_only close_within_128 part B: n=30 M0=0.062 M1=0.263 MW=0.096 C1=0.171
+    A1 N0-MA  +0.021 [-0.005,+0.049] p=0.0763 q=0.1144 fail
+    A2 MC-MA  +0.012 [-0.020,+0.044] p=0.2770 q=0.3324 fail
+    B1 M1-M0  +0.200 [+0.133,+0.271] p=0.0000 q=0.0001 PASS
+    B2 M1-C1  +0.092 [+0.017,+0.175] p=0.0204 q=0.0409 PASS
+    B3 M1-MW  +0.167 [+0.100,+0.237] p=0.0000 q=0.0001 PASS
+    B4 M0-MW  -0.033 [-0.087,+0.017] p=0.9080 q=0.9080 fail

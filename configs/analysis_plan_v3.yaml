@@ -1,0 +1,53 @@
+experiment: protocol_v3
+model: deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+recipients:
+  pool: results/behavioral/sentinel7b_trajs.jsonl
+  atlas: results/prefix_sufficiency/sentinel7b_native.jsonl
+  criteria: "correct, completed, stable t_s (tau 0.8, 2 points), t_s >= 64, OGap >= 384"
+  anchor: "t_s + (t_stop - t_s) // 2  (mid-OGap)"
+  one_per_problem: true
+protocol:
+  forced_prefix: "recipient natural tokens teacher-forced through anchor+width"
+  width: 32
+  continuations_per_condition: {positive_controls: 4, matrix: 8}
+  shared_seed: "stable_seed(recipient id), identical across conditions"
+  free_steps: 256
+  write_kinds: {replace: "patch alpha=1", interp: "patch alpha=0.5",
+                delta_add: "add (h_D - h_R_natural)", raw_add: "add 0.5*h_D (historical v2)"}
+positive_controls:
+  script: scripts/56_positive_controls_v3.py
+  PC1: "steer along g ⊙ (W_U[</think>] - mean W_U), first 64 free steps; L27 alpha {0.05,0.1,0.2,0.4,0.8}, L19 {0.1,0.2,0.4,0.8} (0.4/0.8 added after the 1.5B smoke run showed g_rel +22 at 0.2 but ~no closure; dose range extended before any 7B result)"
+  PC2: "steer along held-out pre-close direction (7B Confirm-B trajectories); L19 {0.1,0.2}, L13 0.2, L24 0.2"
+  PC3: "own pre-close window -> mid-OGap window; L13/L19 replace & interp; block L13-27 replace"
+  negative: ["NCdir_L19_a0.2 random direction", "NCraw_L19 h + 0.5 h_preclose"]
+  GO: "PC1 must raise close_within_128 vs M0 (sign-flip p<0.05). Main matrix interpretable only if PC1 passes."
+matrix:
+  script: scripts/57_rescue_matrix_v3.py
+  layers: {primary: "19", secondary: "13-27"}
+  conditions: [M0, M1, M1i, M2, M4, NC, C1, C2, C3, C4, C5]
+  max_pairs: 48
+  primary_endpoint: "close_within_128 (mean over K) per pair"
+  secondary: ["close_within_64", "close_within_256", "g_rel_mean_at_{0,16,32,64}"]
+  primary_contrasts: ["M1 - M0", "M1 - C1", "M1 - C2", "M1 - NC"]
+  test: "problem-clustered sign-flip permutation, two-sided, (b+1)/(B+1); BH per endpoint"
+  GO: "M1 > M0 and M1 > C1, C2, NC on close_within_128 (q<0.05)"
+  stop_rule: "if PC1 fails, do not interpret the matrix; if all M/C conditions ≈ M0 while PC1 passes, report bounded negative"
+replication_1p5b:
+  reason: "shared GPU often lacks the ~21 GB a 7B run needs; 1.5B runs first with identical rules"
+  positive_controls: {recipients: results/behavioral/confirm_b_trajs.jsonl, directions_from: discovery_a_trajs}
+  matrix: {pool: results/behavioral/paper2_all8_trajs.jsonl (8 seeds), layers: "19", answer_basis: artifacts/answer_basis.npz}
+amendments:
+  - date: 2026-10-17
+    status: "POST-HOC (written after seeing the 1.5B positive controls and 1.5B matrix; exploratory)"
+    reason: >-
+      1.5B matrix: M1 and C1 (other-problem donor) both close 100% within 128 steps; C2/C4/C5/NC/C3 ~ M0.
+      The donor window ends on the donor's last pre-close token, so the last written position directly
+      feeds the first sampled token (readout). The frozen GO test (M1 > C1) fails.
+    gap_design: >-
+      57 --gap G forces G natural recipient tokens after the write window before free sampling, so only
+      effects carried by attention to the written KV can remain. Run gap in {32, 128} on 1.5B for
+      M0, M1, M1i, M4, C1, C2, C4, C5, NC; 7B only if a gap effect exists.
+    frozen_rule_outcome: "matrix GO criterion (M1 > C1) not met at gap=0"
+offline:
+  interaction: scripts/59_gate_interaction_online.py
+  paper2: scripts/55_paper2_strict_analysis.py

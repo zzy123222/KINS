@@ -1,0 +1,26 @@
+== q8 close_within_256 (PRIMARY): n A/B/C = 11/11/11
+   A: C1=0.114 C4=0.420 M0=0.034 M1=0.557
+   B: M0=0.034 M1=0.011
+   C: KVgap=0.091 KVwin=0.659 KVwinHi=0.080 KVwinK=0.114 KVwinLo=0.659 KVwinV=0.068 M0=0.034 M1=0.557
+   H1 M1-M0           >0 n= 11 +0.523 [+0.250,+0.773] p=0.0065 q=0.0112 underpowered
+   H2 M1-C1           >0 n= 11 +0.443 [+0.239,+0.648] p=0.0039 q=0.0099 underpowered
+   H3 C4-M1           ~0 n= 11 -0.136 [-0.330,+0.057] p=0.7062 q=0.7062 underpowered
+   H4 M1-M0 L26-35    ~0 n= 11 -0.023 [-0.057,+0.000] p=0.0075 q=0.0112 underpowered
+   H5 KVwin-M0        >0 n= 11 +0.625 [+0.386,+0.830] p=0.0025 q=0.0099 underpowered
+   H6 KVgap-M0        ~0 n= 11 +0.057 [-0.045,+0.216] p=0.4334 q=0.4875 underpowered
+   H7 KVwinLo-M0      >0 n= 11 +0.625 [+0.386,+0.841] p=0.0022 q=0.0099 underpowered
+   H8 KVwinHi-M0      ~0 n= 11 +0.045 [-0.023,+0.136] p=0.2205 q=0.2835 underpowered
+   H9 KVwin-max(K,V)  >0 n= 11 +0.500 [+0.284,+0.716] p=0.0044 q=0.0099 underpowered
+== q8 close_within_128: n A/B/C = 11/11/11
+   A: C1=0.034 C4=0.170 M0=0.023 M1=0.284
+   B: M0=0.023 M1=0.011
+   C: KVgap=0.023 KVwin=0.273 KVwinHi=0.023 KVwinK=0.080 KVwinLo=0.318 KVwinV=0.023 M0=0.023 M1=0.284
+   H1 M1-M0           >0 n= 11 +0.261 [+0.045,+0.489] p=0.0309 q=0.0486 underpowered
+   H2 M1-C1           >0 n= 11 +0.250 [+0.068,+0.455] p=0.0324 q=0.0486 underpowered
+   H3 C4-M1           ~0 n= 11 -0.114 [-0.318,+0.080] p=0.6265 q=0.6265 underpowered
+   H4 M1-M0 L26-35    ~0 n= 11 -0.011 [-0.034,+0.000] p=0.0007 q=0.0042 underpowered
+   H5 KVwin-M0        >0 n= 11 +0.250 [+0.023,+0.500] p=0.0595 q=0.0765 underpowered
+   H6 KVgap-M0        ~0 n= 11 +0.000 [-0.034,+0.034] p=0.0010 q=0.0042 underpowered
+   H7 KVwinLo-M0      >0 n= 11 +0.295 [+0.080,+0.534] p=0.0320 q=0.0486 underpowered
+   H8 KVwinHi-M0      ~0 n= 11 +0.000 [-0.034,+0.034] p=0.0014 q=0.0042 underpowered
+   H9 KVwin-max(K,V)  >0 n= 11 +0.182 [+0.000,+0.432] p=0.1270 q=0.1429 underpowered

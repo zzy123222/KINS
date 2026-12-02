@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-11-10T23:55:42",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": "6d3f5474f3dd2204d3668098754a495efda5a397",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "experiment": "answer_insertion",
+  "model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+  "k": 8,
+  "free_steps": 512
+}

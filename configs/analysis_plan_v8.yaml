@@ -1,0 +1,20 @@
+experiment: protocol_v8_gsm8k_replication
+data:
+  problems: data/processed/confirm_d_gsm8k_problems.jsonl
+  models: {r1_1p5b: {config: configs/confirm_c_1p5b.yaml, seeds: [101-106]}, r1_7b: {config: configs/confirm_c_7b.yaml, seeds: [101-104]}}
+  generation: "batched (02b_generate_batched.py), as plan v4 amendment 1"
+part_A_necessity:
+  script: scripts/84_answer_mask_necessity.py
+  selection: "as plan v6 (first answer marker m >= 300, t_stop - m >= 64, one per problem), max 150"
+  protocol: {before: 8, after: 24, shift: 200, k: 8, free_steps: 256}
+  hypotheses: {A1: "N0 - MA > 0", A2: "MC - MA > 0"}
+part_B_persistence_and_counterfactual:
+  candidates: "78_v4_candidates.py rule (as plan v4), capped at the first 200 candidate problems; native atlas for candidates + donors"
+  recipients: "plan v4 criteria (stable t_s, t_s >= 64, OGap >= 384, one per problem), max 80"
+  script: scripts/80_counterfactual_answer_donor.py
+  protocol: {layers: "13-14", width: 32, gap: 32, k: 8, free_steps: 256, answer_steps: 256, delta: 7, conditions: [M0, M1, MW, C1]}
+  hypotheses: {B1: "M1 - M0 > 0", B2: "M1 - C1 > 0", B3: "M1 - MW > 0", B4: "M0 - MW > 0"}
+endpoints: {primary: close_within_256, secondary: [close_within_128]}
+test: "one-sided paired sign-flip (20000 draws, (b+1)/(B+1)); one BH family per model over A1-A2, B1-B4"
+minimum_n: "a part is reported as underpowered (not as a failure) if fewer than 30 trajectories/recipients qualify"
+amendments: []

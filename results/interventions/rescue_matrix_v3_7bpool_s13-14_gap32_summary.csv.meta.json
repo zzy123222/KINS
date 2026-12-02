@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-10-21T17:12:27",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": "3864e537b61523b035b89c0a388321798c70b0ae",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "unit": "pair_id",
+  "baseline": "M0",
+  "reps": 5000,
+  "test": "problem-clustered sign-flip, two-sided, +1 corrected; BH per endpoint"
+}

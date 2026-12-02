@@ -1,0 +1,44 @@
+== 1.5B close_within_256 (PRIMARY): n(13-14)=80 n(20-27)=80
+   means 13-14: C1=0.277 C1d=0.227 C1p=0.236 C2=0.154 C4=0.508 C5=0.175 M0=0.153 M1=0.520 M2=0.502 M4=0.533 | 20-27: M0=0.153 M1=0.136
+                H               kind  n    diff      lo     hi      p
+ H1 M1-M0 (13-14)        superiority 80  0.3672  0.2938 0.4406 0.0000
+ H2 M1-C1 (13-14)        superiority 80  0.2438  0.1672 0.3234 0.0000
+ H3 C4-M1 (13-14) equivalence +-0.08 80 -0.0125 -0.0469 0.0219 0.0002
+H4a C2-M0 (13-14) equivalence +-0.08 56 -0.0067 -0.0558 0.0424 0.0025
+H4b C5-M0 (13-14) equivalence +-0.08 63  0.0238 -0.0536 0.1032 0.0816
+ H5 M1-M0 (20-27) equivalence +-0.08 80 -0.0172 -0.0406 0.0063 0.0000
+   family (BH over H1-H5):
+               H               kind      p   q_BH  pass
+H1 M1-M0 (13-14)        superiority 0.0000 0.0001  True
+H2 M1-C1 (13-14)        superiority 0.0000 0.0001  True
+H3 C4-M1 (13-14) equivalence +-0.08 0.0002 0.0003  True
+H5 M1-M0 (20-27) equivalence +-0.08 0.0000 0.0001  True
+       H4 (both) equivalence +-0.08 0.0816 0.0816 False
+   secondary:
+     M4-C1d                   +0.306 [+0.223,+0.392] two-sided p=0.0001 n=80
+     M2-C1p                   +0.266 [+0.191,+0.341] two-sided p=0.0001 n=80
+     DiD (M4-M2)-(C1d-C1p)    +0.041 [-0.005,+0.086] two-sided p=0.0915 n=80
+     C1-M0                    +0.123 [+0.047,+0.197] two-sided p=0.0021 n=80
+     C4-C1                    +0.231 [+0.153,+0.314] two-sided p=0.0001 n=80
+== 1.5B close_within_128 (secondary): n(13-14)=80 n(20-27)=80
+   means 13-14: C1=0.142 C1d=0.133 C1p=0.117 C2=0.042 C4=0.311 C5=0.065 M0=0.052 M1=0.303 M2=0.273 M4=0.305 | 20-27: M0=0.052 M1=0.039
+                H               kind  n    diff      lo      hi     p
+ H1 M1-M0 (13-14)        superiority 80  0.2516  0.1875  0.3172 0.000
+ H2 M1-C1 (13-14)        superiority 80  0.1609  0.0891  0.2359 0.000
+ H3 C4-M1 (13-14) equivalence +-0.08 80  0.0078 -0.0219  0.0391 0.000
+H4a C2-M0 (13-14) equivalence +-0.08 56 -0.0022 -0.0268  0.0179 0.000
+H4b C5-M0 (13-14) equivalence +-0.08 63  0.0139 -0.0317  0.0655 0.005
+ H5 M1-M0 (20-27) equivalence +-0.08 80 -0.0125 -0.0234 -0.0016 0.000
+   family (BH over H1-H5):
+               H               kind     p   q_BH  pass
+H1 M1-M0 (13-14)        superiority 0.000 0.0001  True
+H2 M1-C1 (13-14)        superiority 0.000 0.0001  True
+H3 C4-M1 (13-14) equivalence +-0.08 0.000 0.0001  True
+H5 M1-M0 (20-27) equivalence +-0.08 0.000 0.0001  True
+       H4 (both) equivalence +-0.08 0.005 0.0050  True
+   secondary:
+     M4-C1d                   +0.172 [+0.097,+0.250] two-sided p=0.0002 n=80
+     M2-C1p                   +0.156 [+0.095,+0.219] two-sided p=0.0002 n=80
+     DiD (M4-M2)-(C1d-C1p)    +0.016 [-0.020,+0.055] two-sided p=0.4624 n=80
+     C1-M0                    +0.091 [+0.034,+0.145] two-sided p=0.0017 n=80
+     C4-C1                    +0.169 [+0.100,+0.244] two-sided p=0.0002 n=80

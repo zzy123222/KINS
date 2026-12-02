@@ -1,0 +1,18 @@
+== results/interventions/confirm_v11_insert_7.jsonl: recipients 65
+  close_within_512 (PRIMARY): N=0.142 A=0.740 W=0.155 U=0.092
+    H1 A-N +0.598 [+0.513,+0.683] n=65 p=0.0000 q=0.0000 PASS
+    H2 A-U +0.648 [+0.567,+0.725] n=65 p=0.0000 q=0.0000 PASS
+    H3 A-W +0.575 [+0.496,+0.657] n=62 p=0.0000 q=0.0000 PASS
+  close_within_256: N=0.010 A=0.315 W=0.032 U=0.002
+    H1 A-N +0.306 [+0.229,+0.383] n=65 p=0.0000 q=0.0000 PASS
+    H2 A-U +0.313 [+0.237,+0.392] n=65 p=0.0000 q=0.0000 PASS
+    H3 A-W +0.260 [+0.192,+0.335] n=62 p=0.0000 q=0.0000 PASS
+  tokens_to_close: N=497.127 A=328.808 W=480.718 U=505.106
+    H1 A-N -168.319 [-192.601,-144.793] n=65 p=0.0000 q=0.0000 PASS
+    H2 A-U -176.298 [-201.973,-151.050] n=65 p=0.0000 q=0.0000 PASS
+    H3 A-W -144.956 [-171.482,-121.737] n=62 p=0.0000 q=0.0000 PASS
+  N: closed continuations 74, accuracy among closed 0.973
+  A: closed continuations 385, accuracy among closed 0.951
+  W: closed continuations 77, accuracy among closed 0.831
+  U: closed continuations 48, accuracy among closed 0.938
+  W: copied inserted wrong value 8 of 77 closed

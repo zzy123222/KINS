@@ -1,0 +1,80 @@
+== results/interventions/v13x_maskall_r15.jsonl
+   trajectories 120; answer markers up to anchor: median 2; masked tokens MAall median 64, MCall 64
+   close_within_256: n=120 N0=0.402 MA=0.281 MC=0.415 MAall=0.208 MCall=0.407
+      N0-MA        +0.121 [+0.068,+0.173] p=0.0002
+      MC-MA        +0.133 [+0.083,+0.184] p=0.0002
+      N0-MAall     +0.194 [+0.138,+0.249] p=0.0002
+      MCall-MAall  +0.199 [+0.145,+0.255] p=0.0002
+      MA-MAall     +0.073 [+0.039,+0.108] p=0.0002
+   close_within_128: n=120 N0=0.202 MA=0.157 MC=0.209 MAall=0.097 MCall=0.211
+      N0-MA        +0.045 [-0.007,+0.097] p=0.0512
+      MC-MA        +0.052 [+0.003,+0.105] p=0.0250
+      N0-MAall     +0.105 [+0.056,+0.157] p=0.0002
+      MCall-MAall  +0.115 [+0.068,+0.165] p=0.0002
+      MA-MAall     +0.060 [+0.032,+0.093] p=0.0002
+   close_within_64: n=120 N0=0.094 MA=0.052 MC=0.090 MAall=0.027 MCall=0.090
+      N0-MA        +0.042 [-0.002,+0.085] p=0.0362
+      MC-MA        +0.037 [-0.006,+0.080] p=0.0500
+      N0-MAall     +0.067 [+0.026,+0.110] p=0.0020
+      MCall-MAall  +0.062 [+0.022,+0.106] p=0.0017
+      MA-MAall     +0.025 [+0.006,+0.046] p=0.0075
+== results/interventions/v13x_maskall_r7.jsonl
+   trajectories 120; answer markers up to anchor: median 2; masked tokens MAall median 64, MCall 64
+   close_within_256: n=120 N0=0.406 MA=0.321 MC=0.389 MAall=0.266 MCall=0.411
+      N0-MA        +0.085 [+0.042,+0.130] p=0.0002
+      MC-MA        +0.068 [+0.024,+0.113] p=0.0022
+      N0-MAall     +0.141 [+0.092,+0.188] p=0.0002
+      MCall-MAall  +0.146 [+0.101,+0.193] p=0.0002
+      MA-MAall     +0.055 [+0.025,+0.085] p=0.0005
+   close_within_128: n=120 N0=0.206 MA=0.148 MC=0.197 MAall=0.106 MCall=0.206
+      N0-MA        +0.058 [+0.016,+0.103] p=0.0057
+      MC-MA        +0.049 [+0.003,+0.096] p=0.0275
+      N0-MAall     +0.100 [+0.053,+0.146] p=0.0002
+      MCall-MAall  +0.100 [+0.054,+0.148] p=0.0002
+      MA-MAall     +0.042 [+0.017,+0.067] p=0.0010
+   close_within_64: n=120 N0=0.093 MA=0.051 MC=0.089 MAall=0.041 MCall=0.098
+      N0-MA        +0.042 [-0.001,+0.085] p=0.0350
+      MC-MA        +0.037 [-0.004,+0.084] p=0.0610
+      N0-MAall     +0.052 [+0.014,+0.095] p=0.0090
+      MCall-MAall  +0.057 [+0.016,+0.100] p=0.0040
+      MA-MAall     +0.010 [-0.001,+0.023] p=0.0745
+== results/interventions/v13x_maskall_q4.jsonl
+   trajectories 120; answer markers up to anchor: median 2; masked tokens MAall median 64, MCall 64
+   close_within_256: n=120 N0=0.376 MA=0.312 MC=0.393 MAall=0.237 MCall=0.385
+      N0-MA        +0.064 [+0.019,+0.109] p=0.0050
+      MC-MA        +0.080 [+0.031,+0.127] p=0.0012
+      N0-MAall     +0.139 [+0.093,+0.185] p=0.0002
+      MCall-MAall  +0.148 [+0.100,+0.195] p=0.0002
+      MA-MAall     +0.075 [+0.044,+0.107] p=0.0002
+   close_within_128: n=120 N0=0.197 MA=0.160 MC=0.196 MAall=0.106 MCall=0.189
+      N0-MA        +0.036 [-0.014,+0.088] p=0.0847
+      MC-MA        +0.035 [-0.014,+0.085] p=0.0890
+      N0-MAall     +0.091 [+0.044,+0.145] p=0.0007
+      MCall-MAall  +0.082 [+0.031,+0.136] p=0.0012
+      MA-MAall     +0.054 [+0.028,+0.083] p=0.0002
+   close_within_64: n=120 N0=0.084 MA=0.090 MC=0.079 MAall=0.052 MCall=0.081
+      N0-MA        -0.005 [-0.048,+0.037] p=0.6068
+      MC-MA        -0.010 [-0.055,+0.034] p=0.6803
+      N0-MAall     +0.032 [-0.003,+0.070] p=0.0532
+      MCall-MAall  +0.029 [-0.006,+0.069] p=0.0712
+      MA-MAall     +0.037 [+0.019,+0.058] p=0.0002
+== results/interventions/v13x_maskall_q8.jsonl
+   trajectories 120; answer markers up to anchor: median 3; masked tokens MAall median 96, MCall 90
+   close_within_256: n=120 N0=0.465 MA=0.381 MC=0.463 MAall=0.270 MCall=0.478
+      N0-MA        +0.083 [+0.035,+0.131] p=0.0010
+      MC-MA        +0.081 [+0.034,+0.129] p=0.0007
+      N0-MAall     +0.195 [+0.138,+0.255] p=0.0002
+      MCall-MAall  +0.208 [+0.151,+0.268] p=0.0002
+      MA-MAall     +0.111 [+0.073,+0.152] p=0.0002
+   close_within_128: n=120 N0=0.277 MA=0.230 MC=0.272 MAall=0.136 MCall=0.283
+      N0-MA        +0.047 [+0.001,+0.095] p=0.0300
+      MC-MA        +0.042 [-0.008,+0.090] p=0.0482
+      N0-MAall     +0.141 [+0.084,+0.201] p=0.0002
+      MCall-MAall  +0.147 [+0.091,+0.207] p=0.0002
+      MA-MAall     +0.094 [+0.061,+0.127] p=0.0002
+   close_within_64: n=120 N0=0.149 MA=0.086 MC=0.140 MAall=0.037 MCall=0.152
+      N0-MA        +0.062 [+0.019,+0.110] p=0.0037
+      MC-MA        +0.053 [+0.014,+0.095] p=0.0052
+      N0-MAall     +0.111 [+0.065,+0.161] p=0.0002
+      MCall-MAall  +0.115 [+0.066,+0.167] p=0.0002
+      MA-MAall     +0.049 [+0.026,+0.076] p=0.0002

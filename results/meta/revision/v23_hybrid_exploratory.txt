@@ -1,0 +1,2 @@
+q4: natural@16k acc 0.873 tokens 4274 | commit@16k (approx.) acc 0.837 tokens 4004 | diff -0.037 [-0.060, -0.017] | triggered 0.80
+q8: natural@16k acc 0.873 tokens 4560 | commit@16k (approx.) acc 0.857 tokens 4193 | diff -0.017 [-0.040, +0.007] | triggered 0.76

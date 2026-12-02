@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-10-21T22:56:53",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": "7a5dec6f25c12086f624690d667645b1358cb083",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "experiment": "base_qwen25math_1p5b_confirmB",
+  "model_id": "Qwen/Qwen2.5-Math-1.5B",
+  "close_think_id": 151643,
+  "gate_token": "<|endoftext|>",
+  "atlas_cue": "nl",
+  "n_points": 4248
+}

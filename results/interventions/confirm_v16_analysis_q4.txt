@@ -1,0 +1,15 @@
+== results/interventions/confirm_v16_cf_q4.jsonl: recipients 63
+  close_within_256 (PRIMARY): n=63 M0=0.103 M1=0.784 MW=0.169 C1=0.345
+    H1 M1-MW +0.615 [+0.528,+0.696] p=0.0000 q=0.0001 PASS
+    H2 M0-MW -0.065 [-0.141,+0.010] p=0.9568 q=0.9568 fail
+    H3 M1-M0 +0.681 [+0.603,+0.756] p=0.0000 q=0.0001 PASS
+    (secondary) M1-C1 +0.438 [+0.353,+0.520]; MW-C1 -0.177
+  close_within_128: n=63 M0=0.018 M1=0.397 MW=0.030 C1=0.069
+    H1 M1-MW +0.367 [+0.276,+0.458] p=0.0000 q=0.0001 PASS
+    H2 M0-MW -0.012 [-0.036,+0.006] p=0.8733 q=0.8733 fail
+    H3 M1-M0 +0.379 [+0.288,+0.466] p=0.0000 q=0.0001 PASS
+    (secondary) M1-C1 +0.327 [+0.238,+0.419]; MW-C1 -0.040
+  M0: closed continuations 52; copy of counterfactual 0.000; correct 0.269
+  M1: closed continuations 395; copy of counterfactual 0.000; correct 0.539
+  MW: closed continuations 85; copy of counterfactual 0.000; correct 0.494
+  C1: closed continuations 174; copy of counterfactual 0.000; correct 0.379

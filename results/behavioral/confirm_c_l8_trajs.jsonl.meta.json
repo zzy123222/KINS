@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-11-26T23:34:03",
+  "hostname": "ipv6.localhost.cn.2.ip6.arpa",
+  "python": "3.11.16",
+  "git_commit": "9567ab8fb0a37d38a136a6869a2b262388ae2300",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "transformers": "5.17.0",
+  "experiment": "confirm_c_llama8b",
+  "model_id": "/home/zzy/Public_Analysis/CS_mech_2/models/DeepSeek-R1-Distill-Llama-8B",
+  "n_problems": 266,
+  "seeds": [
+    101,
+    102
+  ],
+  "sampling": "batched (plan v4 amendment 1)"
+}

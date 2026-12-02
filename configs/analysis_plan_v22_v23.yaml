@@ -1,0 +1,21 @@
+v22_commitment_templates:
+  question: "Is the stopping effect of an answer statement tied to semantic commitment rather than to one lexical template?"
+  models_data: "R1-Distill-7B on Confirm-C (plan-v9 recipients); Qwen3-4B on Confirm-C (plan-v13 recipients)"
+  script: "scripts/92_answer_insertion.py --commit-set --k 8 --free-steps 512"
+  conditions: {N: none, C1-C3: committed (three phrasings), W1-W3: weak / hedged / conditional, K1: answer but intends to continue}
+  endpoint: close_within_512
+  hypotheses:
+    H1: "mean(C1,C2,C3) - N > 0"
+    H2: "mean(C1,C2,C3) - mean(W1,W2,W3) > 0"
+    H3: "mean(C1,C2,C3) - K1 > 0"
+  test: "paired sign-flip over recipients, bootstrap CI, BH over H1-H3 per model (scripts/131_confirm_v22.py)"
+v23_long_budget:
+  question: "Does the advantage of self-statement commit survive when natural decoding gets 16384 tokens?"
+  data: "every truncated trajectory of the plan-v18 runs (Qwen3-4B, Qwen3-8B; Confirm-F), continued from its own 4096 tokens to 16384"
+  script: "scripts/129_extend_budget.py --total 16384"
+  hypotheses:
+    H1: "on all 150 trajectories, accuracy(self-commit) - accuracy(natural at 16384) > -0.05 (non-inferiority)"
+    H2: "tokens: natural at 16384 - self-commit > 0"
+  descriptive: "natural accuracy at 8192 and 16384; share of truncated trajectories that close and are correct with more budget"
+  test: "paired sign-flip / bootstrap; BH over H1-H2 per model (scripts/131_confirm_v22.py)"
+amendments: []
