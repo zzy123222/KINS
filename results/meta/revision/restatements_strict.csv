@@ -1,0 +1,6 @@
+model,trajectories,strict_after_first_median,broad_after_first_median,first_strict_to_close_median
+R1-1.5B,246,0.0,1.0,11.0
+R1-7B,291,0.0,1.0,10.0
+Qwen3-4B,189,2.0,2.0,447.0
+Qwen3-8B,186,2.0,2.0,282.5
+R1-Llama-8B,91,0.0,1.0,11.0

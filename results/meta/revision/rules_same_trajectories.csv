@@ -1,6 +1,6 @@
-model,trajectories,broad_detected,strict_detected,both_detected,broad_before_onset,strict_before_onset,both_after_onset,strict_minus_broad_median,strict_equals_broad,D1_broad,D2_broad,D1_strict,D2_strict
-R1-1.5B,273,257,246,246,28,2,217,204.5,0.0,724.0,209.0,1139.0,10.0
-R1-7B,311,295,291,291,41,1,249,225.0,0.0,862.0,189.0,1186.0,10.0
-Qwen3-4B,189,189,189,189,10,6,175,5.0,0.0,832.0,368.0,770.0,391.0
-Qwen3-8B,186,186,186,186,15,2,171,53.0,0.0,912.0,523.0,1052.0,283.0
-R1-Llama-8B,96,74,91,71,52,8,19,513.0,0.0,238.0,41.0,293.0,7.0
+model,trajectories,broad_detected,strict_detected,both_detected,broad_before_onset,strict_before_onset,both_after_onset,strict_earlier,same_position,strict_later,strict_minus_broad_median,D1_broad,D2_broad,D1_strict,D2_strict
+R1-1.5B,273,257,246,246,28,2,217,30,0,216,204.5,724.0,209.0,1139.0,10.0
+R1-7B,311,295,291,291,41,1,249,38,0,253,225.0,862.0,189.0,1186.0,10.0
+Qwen3-4B,189,189,189,189,10,6,175,78,0,111,5.0,832.0,368.0,770.0,391.0
+Qwen3-8B,186,186,186,186,15,2,171,65,0,121,53.0,912.0,523.0,1052.0,283.0
+R1-Llama-8B,96,74,91,71,52,8,19,1,0,70,513.0,238.0,41.0,293.0,7.0

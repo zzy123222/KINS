@@ -24,8 +24,7 @@ for name in ("discA", "confB", "s7b", "s7bB"):
             if not (a.exists() and b.exists()):
                 continue
             A, B = pd.read_csv(a), pd.read_csv(b)
-            num = A[~A.layer.isin(["ck_only", "pos_only", "pos_plus_final_len"])]
-            L = num.loc[num.band_auc.idxmax(), "layer"]
+            L = "19"
             g = lambda D, l: D[D.layer.astype(str) == str(l)].iloc[0]
             pa, pb, la, lb = g(A, "pos_only"), g(B, "pos_only"), g(A, L), g(B, L)
             rows.append(dict(cohort=name, trajectories=sub, bands=bb, layer=L, pos_all=pa.band_auc, probe_all=la.band_auc, inc_all=la.band_auc - pa.band_auc,

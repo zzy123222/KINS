@@ -1,0 +1,5 @@
+model,correct_with_onset,gap_median,gap_gt128,with_strict_statement,statement_before_onset,lead_median_all,lead_median_after_onset
+R1-1.5B,273,1164.0,0.9157509157509157,246,2,1103.0,1113.0
+R1-7B,311,1144.0,0.9614147909967846,291,1,1097.0,1098.5
+Qwen3-4B,189,1333.0,1.0,189,6,756.0,761.0
+Qwen3-8B,186,1561.0,1.0,186,2,1038.0,1041.5
