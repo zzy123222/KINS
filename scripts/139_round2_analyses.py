@@ -120,9 +120,10 @@ REG = [("v22", "v22-plan-frozen", "R1-7B, Qwen3-4B", "MATH (Confirm-C)", "no (ne
        ("v27", "v24-plan-frozen", "Qwen3-4B, Qwen3-8B", "MATH, GSM8K", "no (plan-v18/v21 trajectories)", "yes", "-", "150, 300"),
        ("v29", "v29-plan-frozen", "R1-Distill-Llama-8B", "MATH (Confirm-F)", "yes", "no", ">=30", "36"),
        ("v30", "v30-plan-frozen", "R1-7B, Qwen3-4B", "MATH (Confirm-C)", "no (plan-v9/v13 recipients)", "yes (v9, v13)", "-", "93 (R1-7B), 88 (Qwen3-4B)"),
-       ("v31", "v31-plan-frozen", "R1-7B, Qwen3-4B", "MATH (Confirm-C, Confirm-F)", "no (existing trajectories; plan-v30 recipients)", "yes (v14, v30)", ">=30",
-        V31N)]
+       ("v31A", "v31-plan-frozen", "R1-7B, Qwen3-4B", "MATH (Confirm-C, Confirm-F)", "no (existing trajectories; the plan-v14 cohort for Qwen3-4B)",
+        "trajectories reused", ">=30", "45 (R1-7B), 82 (Qwen3-4B)"),
+       ("v31B", "v31-plan-frozen", "R1-7B, Qwen3-4B", "MATH (Confirm-C)", "no (plan-v30 recipients)", "yes (v30)", ">=30", "93 (R1-7B), 88 (Qwen3-4B)")]
 commit = lambda t: subprocess.run(["git", "rev-list", "-n", "1", t], capture_output=True, text=True).stdout.strip()[:7]
-RG = pd.DataFrame([dict(plan=p, tag=t, commit=commit(t), plan_file=f"configs/analysis_plan_{p}.yaml", frozen=tagd.get(t, ""), models=m, data=d,
+RG = pd.DataFrame([dict(plan=p, tag=t, commit=commit(t), plan_file=f"configs/analysis_plan_{p.rstrip('AB')}.yaml", frozen=tagd.get(t, ""), models=m, data=d,
                         new_problems=n, recipients_reused=r, planned_n=pn, actual_n=an) for p, t, m, d, n, r, pn, an in REG])
 RG.to_csv(O / "registry.csv", index=False); print(RG.to_string(index=False))

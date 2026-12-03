@@ -30,7 +30,7 @@ def tag(ax, s):
 
 
 def save(fig, name):
-    fig.savefig(OUT / name, dpi=200, bbox_inches="tight"); plt.close(fig); print(name)
+    fig.savefig(OUT / name, dpi=300, bbox_inches="tight"); fig.savefig(OUT / name.replace(".png", ".pdf"), bbox_inches="tight"); plt.close(fig); print(name)
 
 
 def phenotype():
@@ -49,16 +49,18 @@ def phenotype():
         A = A[A.cue == "native"] if "cue" in A else A
         tmap = {(r.problem_id, int(r.seed)): int(r.t_s) for r in add_sufficiency_onset(A).dropna().itertuples()}
         tok = AutoTokenizer.from_pretrained(mid, local_files_only=True, cache_dir=cache)
-        subs = [tok.encode(m, add_special_tokens=False) for m in ["\\boxed{", "final answer", "Final Answer", "Therefore,"]]
+        import importlib.util
+        sp_ = importlib.util.spec_from_file_location("sm3", "scripts/143_strict_mask.py"); sm3 = importlib.util.module_from_spec(sp_); sp_.loader.exec_module(sm3)
         gaps, leads = [], []
         for t in T:
             k = (t["problem_id"], int(t["seed"]))
             if k not in tmap or not t.get("is_correct") or t.get("is_truncated"):
                 continue
             end = int(t["reasoning_end"]); gaps.append(end - tmap[k]); seq = t["output_token_ids"][:end]
-            pos = [i for s in subs for i in [find_subsequence(seq, s)] if i is not None]
+            text, starts = sm3.char_map(tok, seq)
+            pos = sm3.strict_spans(text.replace("Ġ", " ").replace("Ċ", "\n"), starts)
             if pos:
-                leads.append(min(pos) - tmap[k])
+                leads.append(pos[0] - tmap[k])
         out[lab] = (np.array(gaps), np.array(leads))
     return out
 
@@ -69,23 +71,25 @@ def fig_overview():
     ax = fig.add_subplot(gs[0, :]); ax.axis("off"); ax.set_xlim(0, 100); ax.set_ylim(0, 40); tag(ax, "a")
     ax.annotate("", xy=(97, 26), xytext=(3, 26), arrowprops=dict(arrowstyle="->", lw=1.6))
     ax.text(50, 37.5, "A reasoning trajectory (tokens inside <think> ... </think>)", ha="center", fontsize=10)
-    ev = [(5, "prompt"), (24, "sufficiency onset $t_s$\n(forced answer correct, $q\\geq0.8$)"), (68, "first committed\nanswer statement"),
-          (79, "closing-like\nstate"), (92, "</think>\n(natural close)")]
+    P = phenotype()
+    lead_med = [np.median(P[m][1]) for m, _ in MODELS]
+    ev = [(5, "prompt"), (24, "sufficiency onset $t_s$\n(forced answer correct, $q\\geq0.8$)"), (68, "first explicit\nanswer statement"),
+          (92, "</think>\n(natural close)")]
     for x, s in ev:
         ax.plot([x, x], [24, 28], color="black", lw=1.4); ax.text(x, 30, s, ha="center", va="bottom", fontsize=8.2)
     ax.add_patch(mpatches.FancyBboxPatch((24, 21.5), 44, 2.4, boxstyle="round,pad=0.2", color="#fdd49e", lw=0))
-    ax.text(46, 19.2, "overthinking gap: the model can answer but has not stated an answer (median 570-861 tokens)", ha="center", fontsize=8)
+    ax.text(46, 19.2, f"the model can answer but has not yet stated an answer (median {min(lead_med):.0f}-{max(lead_med):.0f} tokens, strict rule)",
+            ha="center", fontsize=8)
     ax.add_patch(mpatches.FancyBboxPatch((68, 21.5), 24, 2.4, boxstyle="round,pad=0.2", color="#c7e9c0", lw=0))
-    ax.text(80, 19.2, "reads its own answer and stops", ha="center", fontsize=8)
-    boxes = [(3, "Latent sufficiency is readable\nonly modestly beyond position\nand does not drive the close\n(Fig. 2)", "#eeeeee"),
-             (22, "States written after an answer\nstatement persist in early-middle\nlayers and push later tokens to close\n(Fig. 3)", "#deebf7"),
-             (41, "Later tokens read them through\nkeys and values of the written\npositions\n(Fig. 4)", "#deebf7"),
-             (60, "Change the stated answer: no push.\nHide own statements: later close.\nInsert a committed answer: early close\n(Fig. 5)", "#e5f5e0"),
-             (79, "Post-training makes it a stopping\nrule (Fig. 6); a zero-cost decoding\nrule follows (Fig. 7)", "#fee6ce")]
+    ax.text(80, 19.2, "reading its own statement promotes closing", ha="center", fontsize=8)
+    boxes = [(3, "Forced-answer sufficiency is\ndecodable beyond position only\nto a limited degree and is weakly\ncoupled to the closing logit", "#eeeeee"),
+             (22, "States written after an answer\nstatement persist in early-middle\nlayers and raise later closure", "#deebf7"),
+             (41, "Later tokens read them through\nthe keys and values of the written\npositions; replacing these keys and\nvalues removes an inserted answer's effect", "#deebf7"),
+             (60, "Counterfactual answers attenuate it;\nhiding explicit statements, not matched\nconclusions, delays the close; inserting\na committed answer ends reasoning early", "#e5f5e0"),
+             (79, "Post-training strengthens the\nresponse (one matched pair); a\nrollout-free commitment rule\nshortens reasoning at a fixed budget", "#fee6ce")]
     for x, s, c in boxes:
         ax.add_patch(mpatches.FancyBboxPatch((x, 0.5), 17.5, 13.5, boxstyle="round,pad=0.4", color=c, lw=0))
-        ax.text(x + 8.75, 7.2, s, ha="center", va="center", fontsize=7.8)
-    P = phenotype()
+        ax.text(x + 8.75, 7.2, s, ha="center", va="center", fontsize=7.2)
     ax = fig.add_subplot(gs[1, 0]); tag(ax, "b")
     data = [P[m][0] for m, _ in MODELS]
     bp = ax.boxplot(data, widths=0.55, patch_artist=True, showfliers=False)
@@ -102,8 +106,8 @@ def fig_overview():
     for patch, (_, c) in zip(bp["boxes"], MODELS):
         patch.set_facecolor(c); patch.set_alpha(0.6)
     ax.axhline(0, color="grey", ls="--", lw=0.8); ax.set_xticks(range(1, 5), [m for m, _ in MODELS], fontsize=8)
-    ax.set_ylabel("tokens from sufficiency to first answer statement", fontsize=8.5)
-    ax.set_title("Sufficiency precedes the first answer statement", fontsize=9)
+    ax.set_ylabel("tokens from sufficiency to first explicit\nanswer statement (strict rule)", fontsize=8.5)
+    ax.set_title("Sufficiency precedes the first explicit answer statement", fontsize=9)
     ph = pd.read_csv("results/meta/phenotype_all_models.csv")
     ax = fig.add_subplot(gs[1, 2]); tag(ax, "d")
     x = np.arange(4); w = 0.38

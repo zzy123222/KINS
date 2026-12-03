@@ -36,7 +36,7 @@ def main():
     for o in outs:
         o.mkdir(parents=True, exist_ok=True)
 
-    fig, axes = plt.subplots(1, 3, figsize=(14.5, 3.8), gridspec_kw={"width_ratios": [1.25, 1.25, 1]})
+    fig, axes = plt.subplots(1, 4, figsize=(19, 3.8), gridspec_kw={"width_ratios": [1.25, 1.25, 1, 1.15]})
     x = np.arange(len(COH)); w = 0.26
     for ax, bands, title in ((axes[0], "progress", "(a) bands of normalised progress"),
                              (axes[1], "abs", "(b) bands of absolute position (online)")):
@@ -58,6 +58,19 @@ def main():
     axes[2].set(ylabel="cos(v_S, v_G), position-residualised", title="(c) S-G orthogonality (Discovery A)")
     for i, v in enumerate(geo.cos_S_G_pos_residualized):
         axes[2].annotate(f"{v:.3f}", (i, v), ha="center", va="bottom", fontsize=8)
+    global A
+    keep = A
+    for j, (src, lab, c) in enumerate(((Path("results/probes_audit"), "all checkpoints", BLUE), (Path("results/probes_R8"), "refined checkpoints (R=8)", ORANGE))):
+        A = src
+        vals = [load(n, "all", "abs") for n, _ in COH]
+        xs = x + (j - 0.5) * 0.34
+        axes[3].errorbar(xs, [v["d"] for v in vals], yerr=[[v["d"] - v["lo"] for v in vals], [v["hi"] - v["d"] for v in vals]],
+                         fmt="o", color=c, capsize=3, label=lab)
+    A = keep
+    axes[3].axhline(0, color="k", lw=0.8)
+    axes[3].set(xticks=x, xticklabels=[l for _, l in COH], ylabel="probe minus position-only AUROC",
+                title="(d) increment over position, 95% problem-clustered CI")
+    axes[3].tick_params(axis="x", labelsize=8); axes[3].legend(fontsize=7, frameon=False)
     fig.tight_layout()
     for o in outs:
         fig.savefig(o / "fig2_representation.png", dpi=200)

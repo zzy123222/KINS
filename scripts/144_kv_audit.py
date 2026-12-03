@@ -10,8 +10,11 @@ from llm_mech.modeling import load_model_and_tokenizer
 from llm_mech.utils import read_jsonl
 
 ap = argparse.ArgumentParser(); ap.add_argument("--config", required=True); ap.add_argument("--trajectories", required=True)
-ap.add_argument("--n", type=int, default=5); ap.add_argument("--out", required=True); a = ap.parse_args()
-cfg = load_config(a.config); L = load_model_and_tokenizer(cfg.model, cfg.cache_dir); model, tok = L.model, L.tokenizer
+ap.add_argument("--n", type=int, default=5); ap.add_argument("--out", required=True); ap.add_argument("--dtype", default=None); a = ap.parse_args()
+cfg = load_config(a.config)
+if a.dtype:
+    cfg.model.dtype = a.dtype
+L = load_model_and_tokenizer(cfg.model, cfg.cache_dir); model, tok = L.model, L.tokenizer
 close_id = int(tok.encode("</think>", add_special_tokens=False)[0])
 neutral = tok.encode("\n\nOkay, let me continue with the next step and look at the remaining details of the problem once more, carefully and slowly.\n\n",
                      add_special_tokens=False)
@@ -44,10 +47,15 @@ for t in list(read_jsonl(a.trajectories))[: a.n]:
         return h
     base = run(seqA, cap); run(seqU, capu)
     ident = run(seqA, put("A")); swap = run(seqA, put("U"))
+    dev = next(model.parameters()).device; ids = t["prompt_token_ids"] + seqA
     with torch.inference_mode():
-        lg = model(input_ids=torch.tensor([t["prompt_token_ids"] + seqA], device=next(model.parameters()).device)).logits[0, -1].float()
-    full = float(lg[close_id])
-    out.append(dict(traj=f"{t['problem_id']}__s{t['seed']}", cache_len=info["cache_len"], expected_cache_len=npr + ff - 1,
-                    close_logit_cached=base, close_logit_full_forward=full, close_logit_identity_write=ident, close_logit_neutral_write=swap))
+        lg = model(input_ids=torch.tensor([ids], device=dev)).logits[0, -1].float()
+        o1 = model(input_ids=torch.tensor([ids[:-1]], device=dev), use_cache=True)
+        lc = model(input_ids=torch.tensor([ids[-1:]], device=dev), past_key_values=o1.past_key_values, use_cache=True).logits[0, -1].float()
+    full = float(lg[close_id]); dl = (lc - lg).abs(); pf, pc = torch.softmax(lg, -1)[close_id].item(), torch.softmax(lc, -1)[close_id].item()
+    out.append(dict(traj=f"{t['problem_id']}__s{t['seed']}", dtype=str(next(model.parameters()).dtype), cache_len=info["cache_len"], expected_cache_len=npr + ff - 1,
+                    close_logit_cached=base, close_logit_full_forward=full, close_logit_identity_write=ident, close_logit_neutral_write=swap,
+                    vocab_logit_mae=float(dl.mean()), vocab_logit_max=float(dl.max()), close_prob_full=pf, close_prob_cached=pc,
+                    close_prob_absdiff=abs(pf - pc), same_argmax=bool(int(lg.argmax()) == int(lc.argmax()))))
     print(json.dumps(out[-1]), flush=True)
 json.dump(out, open(a.out, "w"), indent=1)

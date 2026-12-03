@@ -1,47 +1,82 @@
 [
  {
   "traj": "math500-0134__s101",
+  "dtype": "torch.bfloat16",
   "cache_len": 763,
   "expected_cache_len": 763,
   "close_logit_cached": 15.375,
   "close_logit_full_forward": 15.375,
   "close_logit_identity_write": 15.375,
-  "close_logit_neutral_write": 11.75
+  "close_logit_neutral_write": 11.75,
+  "vocab_logit_mae": 0.02151223085820675,
+  "vocab_logit_max": 0.125,
+  "close_prob_full": 2.2222700408747187e-06,
+  "close_prob_cached": 2.222354851255659e-06,
+  "close_prob_absdiff": 8.481038094032556e-11,
+  "same_argmax": true
  },
  {
   "traj": "math500-0134__s102",
+  "dtype": "torch.bfloat16",
   "cache_len": 763,
   "expected_cache_len": 763,
   "close_logit_cached": 14.25,
   "close_logit_full_forward": 14.1875,
   "close_logit_identity_write": 14.25,
-  "close_logit_neutral_write": 10.5
+  "close_logit_neutral_write": 10.5,
+  "vocab_logit_mae": 0.018915865570306778,
+  "vocab_logit_max": 0.125,
+  "close_prob_full": 7.475517122657038e-06,
+  "close_prob_cached": 7.945818651933223e-06,
+  "close_prob_absdiff": 4.7030152927618474e-07,
+  "same_argmax": true
  },
  {
   "traj": "math500-0134__s103",
+  "dtype": "torch.bfloat16",
   "cache_len": 763,
   "expected_cache_len": 763,
   "close_logit_cached": 17.875,
   "close_logit_full_forward": 17.75,
   "close_logit_identity_write": 17.875,
-  "close_logit_neutral_write": 13.875
+  "close_logit_neutral_write": 13.875,
+  "vocab_logit_mae": 0.10116539895534515,
+  "vocab_logit_max": 0.25,
+  "close_prob_full": 4.284310307411943e-06,
+  "close_prob_cached": 4.2838223635044415e-06,
+  "close_prob_absdiff": 4.87943907501176e-10,
+  "same_argmax": true
  },
  {
   "traj": "math500-0134__s104",
+  "dtype": "torch.bfloat16",
   "cache_len": 763,
   "expected_cache_len": 763,
   "close_logit_cached": 14.4375,
   "close_logit_full_forward": 14.25,
   "close_logit_identity_write": 14.4375,
-  "close_logit_neutral_write": 12.875
+  "close_logit_neutral_write": 12.875,
+  "vocab_logit_mae": 0.11045372486114502,
+  "vocab_logit_max": 0.25,
+  "close_prob_full": 4.377207915240433e-06,
+  "close_prob_cached": 4.139229531574529e-06,
+  "close_prob_absdiff": 2.379783836659044e-07,
+  "same_argmax": true
  },
  {
   "traj": "math500-0135__s101",
+  "dtype": "torch.bfloat16",
   "cache_len": 717,
   "expected_cache_len": 717,
   "close_logit_cached": 16.375,
   "close_logit_full_forward": 16.5,
   "close_logit_identity_write": 16.375,
-  "close_logit_neutral_write": 14.3125
+  "close_logit_neutral_write": 14.3125,
+  "vocab_logit_mae": 0.014917135238647461,
+  "vocab_logit_max": 0.125,
+  "close_prob_full": 7.442847049787815e-07,
+  "close_prob_cached": 6.570572281816567e-07,
+  "close_prob_absdiff": 8.722747679712484e-08,
+  "same_argmax": true
  }
 ]
