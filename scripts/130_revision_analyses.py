@@ -24,7 +24,7 @@ for m, f in ATL.items():
             for t in map(json.loads, open(f"results/behavioral/{TRJ[m]}_trajs.jsonl"))}
     for th in (0.7, 0.8, 0.9):
         gaps, k_at, n_traj = [], [], 0
-        for (p, s), g in A.sort_values("checkpoint").groupby(["problem_id", "seed"]):
+        for (p, s), g in A[A.k == 8].sort_values("checkpoint").groupby(["problem_id", "seed"]):
             n_traj += 1
             q = g.q_mean.to_numpy(float); i = first_stable_index(q >= th, 2)
             if i is None:
@@ -34,7 +34,7 @@ for m, f in ATL.items():
             if e and e[1]:
                 gaps.append(e[0] - int(g.checkpoint.iloc[i]))
         gaps = np.array(gaps)
-        thr.append(dict(model=m, threshold=th, trajectories=n_traj, with_onset=len(k_at), correct_completed=len(gaps),
+        thr.append(dict(model=m, threshold=th, trajectories_with_refined_points=n_traj, with_onset=len(k_at), coverage=len(k_at) / max(n_traj, 1), correct_completed=len(gaps),
                         gap_median=float(np.median(gaps)) if len(gaps) else np.nan, gap_gt128=float(np.mean(gaps > 128)) if len(gaps) else np.nan))
         if th == 0.8:
             aud.append(dict(model=m, atlas_rows=len(A), coarse_K2_rows=int((A.k == 2).sum()), refined_K8_rows=int((A.k == 8).sum()),
@@ -108,8 +108,8 @@ print(E.to_string(index=False, float_format=lambda v: f"{v:.3f}"))
 
 
 H = pd.DataFrame([
-    dict(layer="Pre-registered superiority tests of the seven central claims", count=len(T), correction="one BH over all 40 (plus BH within plan and model)", role="primary confirmation"),
-    dict(layer="Pre-registered test rows in all frozen plans (v4-v16), incl. equivalence and secondary", count=108, correction="BH within plan and model", role="complete record (Appendix C)"),
+    dict(layer="Pre-registered superiority tests of the seven central claims", count=len(T), correction=f"one BH over all {len(T)} aggregated tests (plus BH within plan and model)", role="primary confirmation"),
+    dict(layer="Pre-registered test rows of plans v4-v16 (Tables C.1-C.8; revision plans v17-v30 in Tables C.13-C.17)", count=108, correction="BH within plan and model", role="complete record (Appendix C)"),
     dict(layer="Pre-registered equivalence hypotheses (TOST, margin 0.08)", count=len(E), correction="TOST within plan; margins 0.05/0.10 as sensitivity", role="absence of effect where predicted"),
     dict(layer="Decoding-policy and baseline tests (v17-v21)", count=3 * 4 + 3 * 2 + 2 * 2 + 3 * 2 + 1 * 4, correction="BH within plan and model", role="application"),
     dict(layer="Post-training comparison (v20)", count=5 * 3, correction="BH over H1-H5 per endpoint", role="post-training"),

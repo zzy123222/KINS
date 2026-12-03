@@ -1,0 +1,10 @@
+plan,tag,commit,plan_file,frozen,models,data,new_problems,recipients_reused,planned_n,actual_n
+v22,v22-plan-frozen,d9fd2da,configs/analysis_plan_v22.yaml,2026-11-26,"R1-7B, Qwen3-4B",MATH (Confirm-C),no (new hypotheses on plan-v9/v13 recipients),"yes (v9, v13)",-,"98, 90"
+v23,v22-plan-frozen,d9fd2da,configs/analysis_plan_v23.yaml,2026-11-26,"Qwen3-4B, Qwen3-8B",MATH (Confirm-F),no (plan-v18 trajectories),yes (v18),-,"150, 150"
+v24,v24-plan-frozen,9567ab8,configs/analysis_plan_v24.yaml,2026-11-26,"Qwen3-4B, Qwen3-8B",GPQA-Diamond,yes,no,>=30,"61, 64 (masking); 198, 198 (decoding); 8 (insertion, not evaluable)"
+v25,v24-plan-frozen,9567ab8,configs/analysis_plan_v25.yaml,2026-11-26,R1-Distill-Llama-8B,MATH (Confirm-C),yes (new model),within plan (A-C share recipients),>=30,"29 (A-C), 103 (D)"
+v26,v24-plan-frozen,9567ab8,configs/analysis_plan_v26.yaml,2026-11-26,Qwen3-8B,MATH (Confirm-F),no (6 new seeds on Confirm-F problems; 18 of 27 recipients new),yes (9 of 27 from v15),>=30,"27 recipients, 27 problems"
+v27,v24-plan-frozen,9567ab8,configs/analysis_plan_v27.yaml,2026-11-26,"Qwen3-4B, Qwen3-8B","MATH, GSM8K",no (plan-v18/v21 trajectories),yes,-,"150, 300"
+v29,v29-plan-frozen,731279f,configs/analysis_plan_v29.yaml,2026-11-30,R1-Distill-Llama-8B,MATH (Confirm-F),yes,no,>=30,36
+v30,v30-plan-frozen,e3b3482,configs/analysis_plan_v30.yaml,2026-12-02,"R1-7B, Qwen3-4B",MATH (Confirm-C),no (plan-v9/v13 recipients),"yes (v9, v13)",-,"93 (R1-7B), 88 (Qwen3-4B)"
+v31,v31-plan-frozen,3195668,configs/analysis_plan_v31.yaml,2026-12-02,"R1-7B, Qwen3-4B","MATH (Confirm-C, Confirm-F)",no (existing trajectories; plan-v30 recipients),"yes (v14, v30)",>=30,"88 (q4), 93 (r7)"

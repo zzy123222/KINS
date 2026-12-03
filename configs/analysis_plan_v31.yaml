@@ -1,0 +1,38 @@
+plan: v31
+frozen: 2026-12-03
+motivation: "Round-3 review: the broad answer marker introduced a final-answer statement in only 35 of 93 audited trajectories, so masking
+  every broad-marker span may hide intermediate conclusions as well. v31A asks whether hiding strictly detected answer statements lowers
+  closure more than hiding matched intermediate conclusions or ordinary text. v31B asks whether the early-middle-layer result of v30
+  survives when the early-middle block has the same number of layers as the late block."
+part_A:
+  script: "scripts/143_strict_mask.py --k 8 --free-steps 256 --max-n 120"
+  models_data: "R1-Distill-7B on Confirm-C trajectories; Qwen3-4B on Confirm-F trajectories (the plan-v14 cohort); correct, completed, one per problem"
+  strict_rule: "boxed answer, or '(final) answer is / should be / would be / = X' with X not a judgement or hedge word; fixed before validation,
+    validated by manual annotation of an independent sample of 100 trajectories (scripts/146_strict_validation.py)"
+  conditions:
+    N0: "no mask"
+    MS: "all strict answer-statement spans (8 tokens before to 24 after) up to the continuation point"
+    MI: "the same number of 'Therefore,' spans that contain no strict statement and not the gold answer string, nearest in position"
+    MC: "MS shifted 200 tokens earlier, minus overlaps with marker spans"
+    MB: "every broad-marker span (plans v14/v24/v25 definition), descriptive"
+  endpoint: close_within_256
+  hypotheses:
+    H1: "N0 - MS > 0"
+    H2: "MI - MS > 0"
+    H3: "MC - MS > 0"
+  power_floor: 30
+part_B:
+  script: "scripts/137_insertion_kv.py --conds A_KVloeq (plan-v30 recipients, seeds and outputs reused for A, U and A_KVhi)"
+  condition: "A, inserted positions' keys and values replaced by those of U in the block of layers just below the split with as many layers
+    as the late block (R1-Distill-7B layers 12-19; Qwen3-4B layers 8-21)"
+  endpoint: close_within_512
+  hypotheses:
+    H4: "A - A_KVloeq > 0"
+    H5: "A_KVhi - A_KVloeq > 0"
+test: "paired sign-flip over trajectories or recipients, bootstrap CI, BH over H1-H5 per model (scripts/145_confirm_v31.py)"
+amendments:
+  - date: 2026-12-03
+    change: "Throughput only, before any v31 result was inspected: the analysis script 145_confirm_v31.py was committed after the freeze; the
+      Qwen3-4B strict-masking run is split between two GPUs, a second process taking the same eligible trajectories in reverse order and each
+      process skipping trajectories already written by the other; rows are merged by trajectory and condition, the first copy kept."
+reuse: "no new problems; trajectories and v30 recipients are reused, which is stated in the registry"

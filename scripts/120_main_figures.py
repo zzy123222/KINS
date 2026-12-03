@@ -279,8 +279,55 @@ def fig_post():
     fig.tight_layout(); save(fig, "fig_m6_posttraining.png")
 
 
+def fig_revision():
+    fig, axs = plt.subplots(1, 4, figsize=(19, 4.3), gridspec_kw={"width_ratios": [1.5, 1.2, 0.9, 0.9]})
+    ax = axs[0]; tag(ax, "a")
+    grp = [("none", ["N"]), ("committed", ["C1", "C2", "C3"]), ("weak / hedged /\nconditional", ["W1", "W2", "W3"]), ("answer, but\ncontinue checking", ["K1"])]
+    sets = [("R1-Distill-7B (98)", "confirm_v22_commit_r7.jsonl", C7), ("Qwen3-4B (90)", "confirm_v22_commit_q4.jsonl", Q4),
+            ("R1-Distill-Llama-8B (29)", "confirm_v25_commit_l8.jsonl", "#ff7f0e")]
+    x = np.arange(len(grp)); w = 0.26
+    for i, (lab, f, c) in enumerate(sets):
+        p = piv(f, "rid", "close_within_512"); ms = [mci(p[cs].mean(axis=1)) for _, cs in grp]
+        ax.bar(x + (i - 1) * w, [m[0] for m in ms], w, yerr=[[m[1] for m in ms], [m[2] for m in ms]], color=c, capsize=2, label=lab)
+    ax.set_xticks(x, [g for g, _ in grp], fontsize=8); ax.set_ylabel("closure within 512 steps", fontsize=8); ax.legend(fontsize=7, frameon=False)
+    ax.set_title("Graded commitment, same answer (v22, v25)", fontsize=9)
+    ax = axs[1]; tag(ax, "b")
+    W = [("R1-1.5B", "confirm_v4_15_L13-14.jsonl", C15), ("R1-7B", "confirm_v4_7_L13-14.jsonl", C7), ("Qwen3-4B", "confirm_v15_A_q4.jsonl", Q4),
+         ("Qwen3-8B", "confirm_v26_A_q8.jsonl", Q8), ("R1-Llama-8B", "confirm_v29_A_l8.jsonl", "#ff7f0e")]
+    for i, (lab, f, c) in enumerate(W):
+        p = piv(f); m0, m1 = mci(p.M0), mci(p.M1)
+        ax.errorbar([i - 0.15], [m0[0]], yerr=[[m0[1]], [m0[2]]], fmt="o", color="grey", ms=5, capsize=2)
+        ax.errorbar([i + 0.15], [m1[0]], yerr=[[m1[1]], [m1[2]]], fmt="o", color=c, ms=6, capsize=2)
+        ax.plot([i - 0.15, i + 0.15], [m0[0], m1[0]], color=c, lw=1)
+    ax.set_xticks(range(len(W)), [f"{l}\n(n={len(piv(f))})" for l, f, _ in W], fontsize=7.5); ax.set_ylim(0, 1)
+    ax.set_ylabel("closure within 256 steps", fontsize=8); ax.set_title("Persistent write, three model groups (grey: no write)", fontsize=9)
+    ax = axs[2]; tag(ax, "c")
+    d = [(f"Qwen3-{m[1]}B", piv(f"confirm_v24_maskall_gpqa_q{m[1]}.jsonl", "traj"), c) for m, c in (("q4", Q4), ("q8", Q8))]
+    panel(ax, d, ["N0", "MAall", "MCall"], ["no mask", "all answers\nhidden", "control\nhidden"], "GPQA-Diamond (v24)", ymax=0.6)
+    ax = axs[3]; tag(ax, "d")
+    for m, c in (("q4", Q4), ("q8", Q8)):
+        V = pd.DataFrame([json.loads(l) for l in open(I / f"confirm_v18_self_{m}.jsonl")])
+        Lg = {r["tid"]: r for r in map(json.loads, open(I / f"confirm_v23_long_{m}.jsonl"))}
+        def nat(b):
+            out = []
+            for v in V.itertuples():
+                if not v.truncated:
+                    out.append(float(v.natural_correct))
+                else:
+                    e = Lg.get(v.tid); out.append(float(bool(e and e["close_pos"] is not None and e["close_pos"] < b and e["correct_after_close"])))
+            return np.mean(out)
+        ax.plot([4096, 8192, 16384], [V.natural_correct.astype(float).mean(), nat(8192), nat(16384)], "o-", color=c, label=f"natural, Qwen3-{m[1]}B")
+        ax.scatter([4096], [V.commit_correct.apply(np.mean).mean()], marker="*", s=140, color=c, edgecolor="black", zorder=3,
+                   label=f"self-commit, Qwen3-{m[1]}B")
+    ax.set_xscale("log", base=2); ax.set_xticks([4096, 8192, 16384], ["4k", "8k", "16k"]); ax.set_ylim(0.4, 1)
+    ax.set_xlabel("token budget", fontsize=8); ax.set_ylabel("accuracy (MATH, Confirm-F)", fontsize=8); ax.legend(fontsize=6.5, frameon=False)
+    ax.set_title("Budget sensitivity (v23)", fontsize=9)
+    fig.tight_layout(); save(fig, "fig_m7_revision.png")
+
+
 if __name__ == "__main__":
     import sys
     want = sys.argv[1:] or ["persistence", "route", "answer", "post", "overview"]
     for name in want:
-        {"persistence": fig_persistence, "route": fig_route, "answer": fig_answer, "post": fig_post, "overview": fig_overview}[name]()
+        {"persistence": fig_persistence, "route": fig_route, "answer": fig_answer, "post": fig_post, "overview": fig_overview,
+         "revision": fig_revision}[name]()

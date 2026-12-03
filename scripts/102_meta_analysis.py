@@ -94,9 +94,13 @@ def merge_overlapping(entries):
     return out
 
 
+long = []
 for e in merge_overlapping(raw):
+    long += [dict(claim=e['claim'], plan=e['plan'], data=e['data'], model=e['model'], unit=str(u), value=float(v))
+             for u, v in e['x'].items()]
     x = e.pop("x").values; mu, se, pv = stats(x)
     rows.append(dict(**e, n=len(x), effect=mu, se=se, lo=mu - 1.96 * se, hi=mu + 1.96 * se, p=pv))
+pd.DataFrame(long).to_csv(O / "meta_recipient_contrasts.csv", index=False)
 T = pd.DataFrame(rows)
 T["q_global"] = bh(T.p.values)
 T.to_csv(O / "meta_tests.csv", index=False)

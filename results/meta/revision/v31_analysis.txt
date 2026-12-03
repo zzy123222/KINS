@@ -1,0 +1,34 @@
+model part           condition  n  close
+   r7    A                  N0 45  0.444
+   r7    A                  MS 45  0.258
+   r7    A                  MI 45  0.411
+   r7    A                  MC 45  0.442
+   r7    A                  MB 45  0.244
+   r7    A N0-MB (descriptive) 45  0.200
+   r7    B                   A 93  0.473
+   r7    B              A_KVhi 93  0.421
+   r7    B            A_KVloeq 93  0.124
+   r7    B              A_KVlo 93  0.046
+   r7    B                   U 93  0.043
+   q4    A                  N0 82  0.433
+   q4    A                  MS 82  0.238
+   q4    A                  MI 82  0.398
+   q4    A                  MC 82  0.424
+   q4    A                  MB 82  0.181
+   q4    A N0-MB (descriptive) 82  0.252
+   q4    B                   A 88  0.116
+   q4    B              A_KVhi 88  0.099
+   q4    B            A_KVloeq 88  0.023
+   q4    B              A_KVlo 88  0.017
+   q4    B                   U 88  0.011
+model         hypothesis         endpoint  n   mean     lo     hi      p      q  powered
+   r7           H1 N0-MS close_within_256 45 0.1861 0.0944 0.2750 0.0003 0.0004     True
+   r7           H2 MI-MS close_within_256 45 0.1528 0.0611 0.2389 0.0012 0.0012     True
+   r7           H3 MC-MS close_within_256 45 0.1833 0.0972 0.2750 0.0002 0.0003     True
+   r7      H4 A-A_KVloeq close_within_512 93 0.3495 0.2917 0.4086 0.0000 0.0001     True
+   r7 H5 A_KVhi-A_KVloeq close_within_512 93 0.2970 0.2419 0.3535 0.0000 0.0001     True
+   q4           H1 N0-MS close_within_256 82 0.1951 0.1250 0.2668 0.0000 0.0000     True
+   q4           H2 MI-MS close_within_256 82 0.1601 0.0930 0.2271 0.0000 0.0000     True
+   q4           H3 MC-MS close_within_256 82 0.1860 0.1128 0.2607 0.0000 0.0000     True
+   q4      H4 A-A_KVloeq close_within_512 88 0.0938 0.0554 0.1364 0.0000 0.0000     True
+   q4 H5 A_KVhi-A_KVloeq close_within_512 88 0.0767 0.0455 0.1122 0.0000 0.0000     True

@@ -1,0 +1,24 @@
+question: "Does the closing effect of an inserted committed answer depend on the inserted positions' keys and values in early-middle layers?"
+models_data: "R1-Distill-7B on Confirm-C (plan-v9 recipients, K/V split at layer 20); Qwen3-4B on Confirm-C (plan-v13 recipients, split at layer 22)"
+script: "scripts/137_insertion_kv.py --k 8 --free-steps 512"
+conditions:
+  N: "no insertion"
+  A: "own committed answer at sufficiency onset"
+  U: "length-matched neutral sentence"
+  A_KVlo: "A, inserted positions' keys and values below the split replaced by those of U at the first free step"
+  A_KVhi: "A, same at and above the split"
+  A_KVall: "A, all layers"
+endpoint: close_within_512
+hypotheses:
+  H1: "A - N > 0"
+  H2: "A - A_KVlo > 0"
+  H3: "A_KVhi - A_KVlo > 0"
+  H4: "A_KVhi - A equivalent to 0 (+-0.08)"
+test: "paired sign-flip over recipients, bootstrap CI, TOST for H4, BH over H1-H4 per model (scripts/138_confirm_v30.py)"
+amendments:
+  - date: 2026-12-02
+    change: "Implementation fix before any A_KV row was written: the last inserted token (a newline) enters the cache only at the
+      first free step, so it cannot be overwritten then (index error). The swapped span is every inserted position except that last
+      token, which, like all later tokens, is processed after the swap and reads the swapped keys and values. N, A, U rows already
+      written are unaffected."
+

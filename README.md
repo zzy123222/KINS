@@ -16,8 +16,8 @@ All data and results of the study are in this repository:
 - `data/processed/`: the MATH-500 and GSM8K problem sets of every cohort
 - `results/behavioral/`: natural reasoning trajectories (`*_trajs.jsonl.gz`)
 - `results/prefix_sufficiency/`: forced-answer sufficiency atlases
-- `results/interventions/`: outputs of the pre-registered experiments (plans v4 to v29) and of the exploratory experiments reported in the paper
-- `results/meta/`: synthesis tables (`meta_tests.csv`, `meta_claims.csv`) and the revision analyses (`revision/`)
+- `results/interventions/`: outputs of the pre-registered experiments (plans v4 to v31) and of the exploratory experiments reported in the paper; plan v30 (`confirm_v30_inskv_*`) combines committed-answer insertion with key-value replacement, plan v31 (`confirm_v31_strict_*`, `confirm_v31_loeq_*`) masks strictly detected answer statements against matched intermediate conclusions and repeats the key-value replacement in an equal-size block of layers
+- `results/meta/`: synthesis tables (`meta_tests.csv`, `meta_claims.csv`) and the revision analyses (`revision/`), including the manual validation samples of the answer-marker rules (`marker_sample.jsonl`, `strict_sample.jsonl`) with their labels (`scripts/142_marker_validation.py`, `scripts/147_strict_metrics.py`) and the key-value cache audit (`kv_audit_r7.json`, `scripts/144_kv_audit.py`)
 - `results/probes_*`, `results/closing_state/`: probe and closing-state result tables
 
 Figures are not stored; they are drawn from these files by the figure scripts in `scripts/`. Intermediate files (generation shards, candidate lists, intervention pair lists) are not stored either; they are rebuilt by the pipeline.
