@@ -878,261 +878,261 @@ Read-out through window keys/values,v29,MATH,R1-Llama-8B,math500-0443__s105,-0.2
 Read-out through window keys/values,v29,MATH,R1-Llama-8B,math500-0458__s105,-0.125
 Read-out through window keys/values,v29,MATH,R1-Llama-8B,math500-0461__s101,0.0
 Read-out through window keys/values,v29,MATH,R1-Llama-8B,math500-0496__s106,0.5
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0135__s101,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0148__s102,0.625
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0172__s104,0.875
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0177__s105,0.875
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0186__s103,1.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0188__s103,0.375
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0201__s102,0.625
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0203__s102,0.625
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0209__s104,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0225__s103,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0241__s103,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0261__s101,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0263__s104,1.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0265__s102,0.125
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0271__s106,0.125
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0280__s104,0.25
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0287__s105,1.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0290__s104,0.375
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0291__s106,0.125
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0297__s102,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0299__s102,0.5
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0310__s103,-0.125
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0319__s106,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0330__s103,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0337__s102,0.125
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0345__s105,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0350__s103,0.5
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0354__s102,0.875
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0363__s106,0.25
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0417__s105,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0434__s101,0.5
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0437__s101,0.875
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0438__s106,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0440__s101,0.875
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0442__s104,0.625
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0447__s104,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0449__s105,0.125
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0450__s105,0.625
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0452__s104,0.875
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0453__s104,-0.25
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0463__s103,0.625
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0465__s102,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0477__s105,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0479__s103,0.625
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0488__s104,0.25
-Stated answer must agree (true vs answer+7),v5,MATH,R1-1.5B,math500-0498__s104,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0134__s103,0.875
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0135__s102,0.875
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0140__s102,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0142__s102,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0172__s102,0.25
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0177__s104,0.25
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0209__s104,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0213__s102,0.125
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0226__s104,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0244__s101,1.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0249__s102,0.125
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0250__s102,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0251__s101,0.125
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0260__s102,0.875
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0267__s104,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0280__s101,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0281__s101,0.5
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0287__s103,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0288__s103,1.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0290__s102,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0292__s101,1.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0299__s102,0.25
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0310__s102,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0315__s101,0.625
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0337__s103,0.875
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0346__s104,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0354__s103,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0357__s104,0.625
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0378__s101,0.875
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0414__s101,0.25
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0424__s101,0.75
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0428__s102,0.375
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0446__s104,1.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0448__s104,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0450__s103,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0452__s101,0.875
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0473__s102,1.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0474__s102,0.0
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0477__s104,0.25
-Stated answer must agree (true vs answer+7),v5,MATH,R1-7B,math500-0479__s103,0.375
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0114__s101,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0135__s105,0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0139__s106,-0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0167__s104,0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0182__s103,1.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0183__s102,0.75
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0277__s101,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0296__s101,0.375
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0314__s104,0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0323__s103,0.375
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0385__s105,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0416__s106,0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0440__s101,-0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0443__s101,1.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0459__s104,-0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0477__s101,0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0503__s106,0.625
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0532__s102,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0547__s105,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0554__s104,-0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0561__s105,0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0562__s101,0.875
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0593__s101,-0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0595__s106,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0597__s101,0.625
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0627__s101,0.375
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0693__s101,0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0697__s104,-0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0703__s101,0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0725__s104,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0731__s104,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0804__s103,0.5
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0833__s106,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0858__s102,0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0909__s106,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0913__s105,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0931__s104,0.625
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0959__s105,0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1008__s106,0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1010__s101,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1045__s106,0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1047__s105,-0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1074__s106,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1081__s103,0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1103__s103,0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1109__s102,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1122__s101,0.625
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1124__s104,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1133__s103,1.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1157__s106,-0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1185__s106,0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1200__s105,0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1273__s104,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1306__s104,-0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0075__s101,0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0076__s102,0.5
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0123__s102,-0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0153__s102,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0157__s104,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0214__s101,0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0247__s104,0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0293__s103,-0.375
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0361__s103,0.5
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0425__s104,0.375
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0443__s104,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0455__s104,0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0460__s104,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0524__s102,0.375
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0564__s103,-0.375
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0587__s103,0.75
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0593__s102,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0601__s101,0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0687__s101,0.625
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0711__s102,0.5
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0763__s104,-0.375
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0779__s101,0.5
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0802__s101,0.375
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0815__s101,0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0924__s102,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0963__s103,0.25
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0965__s104,0.75
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0990__s104,0.5
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0993__s101,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1000__s101,0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1110__s104,0.375
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1124__s103,0.5
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1133__s103,0.375
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1140__s103,0.375
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1181__s102,-0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1185__s104,0.125
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1215__s102,0.0
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1265__s104,0.5
-Stated answer must agree (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1273__s104,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0027__s101,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0029__s104,0.625
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0038__s104,0.25
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0039__s101,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0040__s101,0.75
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0047__s103,0.875
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0049__s104,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0055__s101,0.875
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0076__s103,0.625
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0081__s101,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0113__s102,0.625
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0131__s103,0.5
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0135__s101,0.625
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0160__s101,0.625
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0169__s101,0.75
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0178__s102,0.5
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0185__s101,0.75
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0187__s102,0.625
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0191__s101,0.25
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0196__s104,0.5
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0200__s101,0.125
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0203__s102,0.875
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0207__s102,0.875
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0211__s102,0.375
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0215__s101,0.875
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0216__s102,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0225__s102,0.5
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0241__s102,0.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0243__s101,0.25
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0258__s102,0.125
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0259__s101,0.875
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0263__s102,0.75
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0268__s101,0.625
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0278__s101,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0319__s101,0.5
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0321__s101,0.25
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0322__s104,0.75
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0325__s101,0.375
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0330__s101,0.375
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0334__s102,-0.25
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0336__s101,0.625
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0341__s103,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0350__s102,0.5
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0363__s102,0.625
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0367__s101,0.125
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0368__s102,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0387__s101,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0404__s102,0.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0407__s101,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0410__s103,0.375
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0411__s101,0.625
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0417__s101,0.875
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0424__s101,0.625
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0434__s101,0.25
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0442__s101,-0.375
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0449__s101,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0453__s102,0.125
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0458__s103,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0476__s103,0.75
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0477__s102,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0479__s102,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0488__s102,0.625
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-4B,math500-0491__s101,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-8B,math500-0006__s102,0.5
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-8B,math500-0045__s106,0.875
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-8B,math500-0141__s106,0.875
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-8B,math500-0160__s101,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-8B,math500-0174__s101,0.375
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-8B,math500-0233__s102,0.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-8B,math500-0246__s102,0.75
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-8B,math500-0250__s101,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-8B,math500-0280__s102,0.875
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-8B,math500-0341__s101,0.875
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-8B,math500-0346__s102,1.0
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-8B,math500-0447__s102,0.375
-Stated answer must agree (true vs answer+7),v16,MATH,Qwen3-8B,math500-0487__s106,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0135__s101,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0148__s102,0.625
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0172__s104,0.875
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0177__s105,0.875
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0186__s103,1.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0188__s103,0.375
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0201__s102,0.625
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0203__s102,0.625
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0209__s104,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0225__s103,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0241__s103,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0261__s101,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0263__s104,1.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0265__s102,0.125
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0271__s106,0.125
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0280__s104,0.25
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0287__s105,1.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0290__s104,0.375
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0291__s106,0.125
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0297__s102,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0299__s102,0.5
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0310__s103,-0.125
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0319__s106,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0330__s103,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0337__s102,0.125
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0345__s105,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0350__s103,0.5
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0354__s102,0.875
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0363__s106,0.25
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0417__s105,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0434__s101,0.5
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0437__s101,0.875
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0438__s106,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0440__s101,0.875
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0442__s104,0.625
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0447__s104,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0449__s105,0.125
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0450__s105,0.625
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0452__s104,0.875
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0453__s104,-0.25
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0463__s103,0.625
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0465__s102,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0477__s105,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0479__s103,0.625
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0488__s104,0.25
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-1.5B,math500-0498__s104,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0134__s103,0.875
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0135__s102,0.875
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0140__s102,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0142__s102,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0172__s102,0.25
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0177__s104,0.25
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0209__s104,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0213__s102,0.125
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0226__s104,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0244__s101,1.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0249__s102,0.125
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0250__s102,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0251__s101,0.125
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0260__s102,0.875
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0267__s104,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0280__s101,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0281__s101,0.5
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0287__s103,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0288__s103,1.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0290__s102,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0292__s101,1.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0299__s102,0.25
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0310__s102,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0315__s101,0.625
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0337__s103,0.875
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0346__s104,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0354__s103,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0357__s104,0.625
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0378__s101,0.875
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0414__s101,0.25
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0424__s101,0.75
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0428__s102,0.375
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0446__s104,1.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0448__s104,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0450__s103,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0452__s101,0.875
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0473__s102,1.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0474__s102,0.0
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0477__s104,0.25
+Answer-content sensitivity (true vs answer+7),v5,MATH,R1-7B,math500-0479__s103,0.375
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0114__s101,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0135__s105,0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0139__s106,-0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0167__s104,0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0182__s103,1.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0183__s102,0.75
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0277__s101,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0296__s101,0.375
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0314__s104,0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0323__s103,0.375
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0385__s105,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0416__s106,0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0440__s101,-0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0443__s101,1.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0459__s104,-0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0477__s101,0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0503__s106,0.625
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0532__s102,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0547__s105,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0554__s104,-0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0561__s105,0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0562__s101,0.875
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0593__s101,-0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0595__s106,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0597__s101,0.625
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0627__s101,0.375
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0693__s101,0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0697__s104,-0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0703__s101,0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0725__s104,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0731__s104,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0804__s103,0.5
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0833__s106,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0858__s102,0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0909__s106,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0913__s105,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0931__s104,0.625
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-0959__s105,0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1008__s106,0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1010__s101,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1045__s106,0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1047__s105,-0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1074__s106,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1081__s103,0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1103__s103,0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1109__s102,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1122__s101,0.625
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1124__s104,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1133__s103,1.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1157__s106,-0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1185__s106,0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1200__s105,0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1273__s104,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-1.5B,gsm8k-1306__s104,-0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0075__s101,0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0076__s102,0.5
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0123__s102,-0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0153__s102,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0157__s104,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0214__s101,0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0247__s104,0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0293__s103,-0.375
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0361__s103,0.5
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0425__s104,0.375
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0443__s104,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0455__s104,0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0460__s104,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0524__s102,0.375
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0564__s103,-0.375
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0587__s103,0.75
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0593__s102,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0601__s101,0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0687__s101,0.625
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0711__s102,0.5
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0763__s104,-0.375
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0779__s101,0.5
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0802__s101,0.375
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0815__s101,0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0924__s102,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0963__s103,0.25
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0965__s104,0.75
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0990__s104,0.5
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-0993__s101,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1000__s101,0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1110__s104,0.375
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1124__s103,0.5
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1133__s103,0.375
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1140__s103,0.375
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1181__s102,-0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1185__s104,0.125
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1215__s102,0.0
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1265__s104,0.5
+Answer-content sensitivity (true vs answer+7),v8,GSM8K,R1-7B,gsm8k-1273__s104,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0027__s101,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0029__s104,0.625
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0038__s104,0.25
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0039__s101,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0040__s101,0.75
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0047__s103,0.875
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0049__s104,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0055__s101,0.875
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0076__s103,0.625
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0081__s101,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0113__s102,0.625
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0131__s103,0.5
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0135__s101,0.625
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0160__s101,0.625
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0169__s101,0.75
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0178__s102,0.5
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0185__s101,0.75
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0187__s102,0.625
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0191__s101,0.25
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0196__s104,0.5
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0200__s101,0.125
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0203__s102,0.875
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0207__s102,0.875
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0211__s102,0.375
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0215__s101,0.875
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0216__s102,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0225__s102,0.5
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0241__s102,0.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0243__s101,0.25
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0258__s102,0.125
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0259__s101,0.875
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0263__s102,0.75
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0268__s101,0.625
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0278__s101,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0319__s101,0.5
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0321__s101,0.25
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0322__s104,0.75
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0325__s101,0.375
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0330__s101,0.375
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0334__s102,-0.25
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0336__s101,0.625
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0341__s103,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0350__s102,0.5
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0363__s102,0.625
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0367__s101,0.125
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0368__s102,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0387__s101,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0404__s102,0.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0407__s101,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0410__s103,0.375
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0411__s101,0.625
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0417__s101,0.875
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0424__s101,0.625
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0434__s101,0.25
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0442__s101,-0.375
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0449__s101,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0453__s102,0.125
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0458__s103,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0476__s103,0.75
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0477__s102,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0479__s102,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0488__s102,0.625
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-4B,math500-0491__s101,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-8B,math500-0006__s102,0.5
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-8B,math500-0045__s106,0.875
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-8B,math500-0141__s106,0.875
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-8B,math500-0160__s101,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-8B,math500-0174__s101,0.375
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-8B,math500-0233__s102,0.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-8B,math500-0246__s102,0.75
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-8B,math500-0250__s101,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-8B,math500-0280__s102,0.875
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-8B,math500-0341__s101,0.875
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-8B,math500-0346__s102,1.0
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-8B,math500-0447__s102,0.375
+Answer-content sensitivity (true vs answer+7),v16,MATH,Qwen3-8B,math500-0487__s106,0.0
 Answer-statement masking: hiding own statements,v6,MATH,R1-1.5B,math500-0134__s102,0.0
 Answer-statement masking: hiding own statements,v6,MATH,R1-1.5B,math500-0135__s101,0.0
 Answer-statement masking: hiding own statements,v6,MATH,R1-1.5B,math500-0137__s101,0.0
