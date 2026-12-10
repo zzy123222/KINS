@@ -1,0 +1,5 @@
+model,eligible_trajectories,distinct_problems,seeds_per_problem,seeds
+R1-Distill-1.5B,273,156,6,101-106
+R1-Distill-7B,311,169,4,101-104
+Qwen3-4B,189,104,2,101-102
+Qwen3-8B,186,103,2,101-102

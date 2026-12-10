@@ -1,0 +1,76 @@
+plan,model,endpoint,hypothesis,contrast,n,estimate,lo,hi,p,q
+v24A,Qwen3-4B,close_within_256 (primary),H1,N0-MAall,61,0.172,0.113,0.236,0.0001,0.0001
+v24A,Qwen3-4B,close_within_256 (primary),H2,MCall-MAall,61,0.176,0.113,0.24,0.0001,0.0001
+v24A,Qwen3-4B,close_within_256 (primary),H3,MA-MAall,61,0.08,0.029,0.137,0.0021,0.0021
+v24A,Qwen3-4B,close_within_128,H1,N0-MAall,61,0.07,0.006,0.131,0.0239,0.0358
+v24A,Qwen3-4B,close_within_128,H2,MCall-MAall,61,0.043,-0.004,0.09,0.0527,0.0527
+v24A,Qwen3-4B,close_within_128,H3,MA-MAall,61,0.037,0.008,0.07,0.0153,0.0358
+v24A,Qwen3-8B,close_within_256 (primary),H1,N0-MAall,64,0.148,0.074,0.223,0.0002,0.0003
+v24A,Qwen3-8B,close_within_256 (primary),H2,MCall-MAall,64,0.125,0.051,0.201,0.0012,0.0012
+v24A,Qwen3-8B,close_within_256 (primary),H3,MA-MAall,64,0.137,0.076,0.201,0.0001,0.0003
+v24A,Qwen3-8B,close_within_128,H1,N0-MAall,64,0.09,0.027,0.158,0.0051,0.0051
+v24A,Qwen3-8B,close_within_128,H2,MCall-MAall,64,0.09,0.025,0.158,0.005,0.0051
+v24A,Qwen3-8B,close_within_128,H3,MA-MAall,64,0.088,0.045,0.135,0.0001,0.0003
+v24B,Qwen3-4B,tokens/accuracy,H1,tokens natural-commit,198,986.384,786.61,1197.786,0.0001,0.0003
+v24B,Qwen3-4B,tokens/accuracy,H2,acc commit-natural > -0.05,198,-0.003,-0.063,0.058,0.0651,0.0976
+v24B,Qwen3-4B,tokens/accuracy,H3,acc commit-natural > 0,198,-0.003,-0.061,0.058,0.5642,0.5642
+v24B,Qwen3-8B,tokens/accuracy,H1,tokens natural-commit,198,751.576,569.088,950.028,0.0001,0.0003
+v24B,Qwen3-8B,tokens/accuracy,H2,acc commit-natural > -0.05,198,0.038,-0.015,0.091,0.0006,0.0009
+v24B,Qwen3-8B,tokens/accuracy,H3,acc commit-natural > 0,198,0.038,-0.013,0.091,0.0887,0.0887
+v25A,R1-Distill-Llama-8B,close_within_512 (primary),H1,A-N,29,0.134,0.065,0.216,0.0009,0.0009
+v25A,R1-Distill-Llama-8B,close_within_512 (primary),H2,A-U,29,0.246,0.168,0.323,0.0,0.0001
+v25A,R1-Distill-Llama-8B,close_within_512 (primary),H3,A-W,20,0.694,0.588,0.794,0.0,0.0001
+v25A,R1-Distill-Llama-8B,close_within_256,H1,A-N,29,0.185,0.108,0.267,0.0001,0.0001
+v25A,R1-Distill-Llama-8B,close_within_256,H2,A-U,29,0.284,0.207,0.362,0.0,0.0001
+v25A,R1-Distill-Llama-8B,close_within_256,H3,A-W,20,0.456,0.362,0.556,0.0,0.0001
+v25A,R1-Distill-Llama-8B,tokens_to_close,H1,A-N,29,-69.599,-99.535,-41.169,0.0001,0.0001
+v25A,R1-Distill-Llama-8B,tokens_to_close,H2,A-U,29,-107.155,-138.331,-77.379,0.0,0.0001
+v25A,R1-Distill-Llama-8B,tokens_to_close,H3,A-W,20,-209.613,-251.535,-173.193,0.0,0.0001
+v25B,R1-Distill-Llama-8B,close_within_512 (primary),H1,A2-N,29,0.086,0.009,0.168,0.0379,0.0379
+v25B,R1-Distill-Llama-8B,close_within_512 (primary),H2,A2-A3,29,0.134,0.034,0.233,0.0111,0.0167
+v25B,R1-Distill-Llama-8B,close_within_512 (primary),H3,A-A3,29,0.181,0.069,0.306,0.0034,0.0103
+v25B,R1-Distill-Llama-8B,close_within_256,H1,A2-N,29,0.121,0.056,0.19,0.0011,0.0017
+v25B,R1-Distill-Llama-8B,close_within_256,H2,A2-A3,29,0.116,0.03,0.194,0.0079,0.0079
+v25B,R1-Distill-Llama-8B,close_within_256,H3,A-A3,29,0.181,0.095,0.272,0.0003,0.001
+v25D,R1-Distill-Llama-8B,close_within_256 (primary),H1,N0-MAall,103,0.181,0.123,0.239,0.0001,0.0001
+v25D,R1-Distill-Llama-8B,close_within_256 (primary),H2,MCall-MAall,103,0.175,0.121,0.231,0.0001,0.0001
+v25D,R1-Distill-Llama-8B,close_within_256 (primary),H3,MA-MAall,103,0.076,0.044,0.112,0.0001,0.0001
+v25D,R1-Distill-Llama-8B,close_within_128,H1,N0-MAall,103,0.141,0.083,0.203,0.0001,0.0001
+v25D,R1-Distill-Llama-8B,close_within_128,H2,MCall-MAall,103,0.152,0.093,0.211,0.0001,0.0001
+v25D,R1-Distill-Llama-8B,close_within_128,H3,MA-MAall,103,0.068,0.038,0.102,0.0001,0.0001
+v26,Qwen3-8B,close_within_256 (primary),H1,M1-M0 >0,27,0.528,0.366,0.685,0.0001,0.0002
+v26,Qwen3-8B,close_within_256 (primary),H2,M1-C1 >0,27,0.37,0.222,0.519,0.0001,0.0002
+v26,Qwen3-8B,close_within_256 (primary),H3,C4-M1 ~0,27,-0.088,-0.199,0.028,0.56,0.56
+v26,Qwen3-8B,close_within_256 (primary),H4,M1-M0 L26-35 ~0,27,-0.037,-0.088,0.009,0.0511,0.0657
+v26,Qwen3-8B,close_within_256 (primary),H5,KVwin-M0 >0,27,0.542,0.403,0.685,0.0001,0.0002
+v26,Qwen3-8B,close_within_256 (primary),H6,KVgap-M0 ~0,27,0.069,-0.009,0.167,0.4106,0.4619
+v26,Qwen3-8B,close_within_256 (primary),H7,KVwinLo-M0 >0,27,0.495,0.356,0.634,0.0001,0.0002
+v26,Qwen3-8B,close_within_256 (primary),H8,KVwinHi-M0 ~0,27,0.037,0.0,0.079,0.0255,0.0382
+v26,Qwen3-8B,close_within_256 (primary),H9,"KVwin-max(K,V) >0",27,0.463,0.329,0.597,0.0001,0.0002
+v26,Qwen3-8B,close_within_128,H1,M1-M0 >0,27,0.356,0.208,0.509,0.0001,0.0004
+v26,Qwen3-8B,close_within_128,H2,M1-C1 >0,27,0.338,0.185,0.495,0.0003,0.0004
+v26,Qwen3-8B,close_within_128,H3,C4-M1 ~0,27,-0.083,-0.208,0.037,0.522,0.522
+v26,Qwen3-8B,close_within_128,H4,M1-M0 L26-35 ~0,27,-0.014,-0.046,0.009,0.0002,0.0004
+v26,Qwen3-8B,close_within_128,H5,KVwin-M0 >0,27,0.306,0.167,0.454,0.0002,0.0004
+v26,Qwen3-8B,close_within_128,H6,KVgap-M0 ~0,27,0.009,-0.037,0.06,0.0014,0.0016
+v26,Qwen3-8B,close_within_128,H7,KVwinLo-M0 >0,27,0.301,0.162,0.449,0.0002,0.0004
+v26,Qwen3-8B,close_within_128,H8,KVwinHi-M0 ~0,27,0.0,-0.037,0.028,0.0003,0.0004
+v26,Qwen3-8B,close_within_128,H9,"KVwin-max(K,V) >0",27,0.259,0.116,0.412,0.0008,0.001
+v29,R1-Distill-Llama-8B,close_within_256 (primary),H1,M1-M0 >0,36,0.167,0.073,0.26,0.0009,0.002
+v29,R1-Distill-Llama-8B,close_within_256 (primary),H2,M1-C1 >0,36,0.226,0.108,0.344,0.0004,0.0012
+v29,R1-Distill-Llama-8B,close_within_256 (primary),H3,C4-M1 ~0,36,-0.01,-0.066,0.045,0.0107,0.016
+v29,R1-Distill-Llama-8B,close_within_256 (primary),H4,M1-M0 L26-35 ~0,36,-0.024,-0.069,0.024,0.0133,0.0171
+v29,R1-Distill-Llama-8B,close_within_256 (primary),H5,KVwin-M0 >0,36,0.184,0.09,0.278,0.0004,0.0012
+v29,R1-Distill-Llama-8B,close_within_256 (primary),H6,KVgap-M0 ~0,36,0.01,-0.042,0.062,0.008,0.0144
+v29,R1-Distill-Llama-8B,close_within_256 (primary),H7,KVwinLo-M0 >0,36,0.205,0.115,0.299,0.0001,0.0009
+v29,R1-Distill-Llama-8B,close_within_256 (primary),H8,KVwinHi-M0 ~0,36,-0.021,-0.08,0.038,0.0299,0.0336
+v29,R1-Distill-Llama-8B,close_within_256 (primary),H9,"KVwin-max(K,V) >0",36,0.09,0.0,0.181,0.0432,0.0432
+v29,R1-Distill-Llama-8B,close_within_128,H1,M1-M0 >0,36,0.205,0.09,0.323,0.001,0.0018
+v29,R1-Distill-Llama-8B,close_within_128,H2,M1-C1 >0,36,0.215,0.104,0.33,0.0003,0.0018
+v29,R1-Distill-Llama-8B,close_within_128,H3,C4-M1 ~0,36,-0.031,-0.083,0.021,0.0417,0.0469
+v29,R1-Distill-Llama-8B,close_within_128,H4,M1-M0 L26-35 ~0,36,0.007,-0.035,0.049,0.0007,0.0018
+v29,R1-Distill-Llama-8B,close_within_128,H5,KVwin-M0 >0,36,0.198,0.087,0.312,0.001,0.0018
+v29,R1-Distill-Llama-8B,close_within_128,H6,KVgap-M0 ~0,36,0.062,0.01,0.118,0.2701,0.2701
+v29,R1-Distill-Llama-8B,close_within_128,H7,KVwinLo-M0 >0,36,0.236,0.128,0.347,0.0005,0.0018
+v29,R1-Distill-Llama-8B,close_within_128,H8,KVwinHi-M0 ~0,36,-0.01,-0.059,0.038,0.0051,0.0076
+v29,R1-Distill-Llama-8B,close_within_128,H9,"KVwin-max(K,V) >0",36,0.111,0.01,0.219,0.0252,0.0324
