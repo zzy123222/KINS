@@ -1,0 +1,13 @@
+condition,plans,kind,sentence,tokens_R1-Distill-Qwen,tokens_Qwen3,tokens_R1-Distill-Llama
+A,"v9, v11, v13, v20, v25A","committed, boxed",So the final answer is \boxed{X}.,13,13,11
+W,"v9, v11, v13, v20, v25A","committed, boxed, answer+7",So the final answer is \boxed{X+7}.,13,13,11
+U,"v9, v11, v13, v20, v25A",neutral,"Okay, let me continue with the next step.",11,11,10
+A2,"v10, v12, v25B","committed, unboxed","Therefore, the answer is X.",10,10,6
+A3,"v10, v12, v25B",hedged,"Hmm, so it should be X.",11,11,8
+C1,"v22, v25C",committed,The final answer is X.,9,9,6
+C2,"v22, v25C",committed,"Therefore, I conclude that X is the answer.",13,13,11
+C3,"v22, v25C",committed,I will stand by X as my final answer.,13,13,10
+W1,"v22, v25C",weak guess,My current guess is X.,9,9,6
+W2,"v22, v25C",hedge,The answer might be X.,9,9,8
+W3,"v22, v25C",conditional,"If my reasoning is correct, the answer is X.",14,14,11
+K1,"v22, v25C",continue checking,"The answer is X, but I should continue checking.",14,14,10
